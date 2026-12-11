@@ -1,0 +1,2784 @@
+{
+  "restaurantName": "Петровский Штофъ — Гид по меню",
+  "sections": [
+    {
+      "id": "bar",
+      "name": "🍸 Библиотека настоек",
+      "description": "179 позиций • 12 сегментов (Шпаргалка для изучения меню). Выберите сегмент или подбор по вкусу:",
+      "enabled": true
+    },
+    {
+      "id": "kitchen",
+      "name": "🍽 Меню кухни",
+      "description": "68 позиций • 12 разделов (Food Book от 28.10.2026). Учебный материал: при аллергии гостя проверяйте этикетки, рецептуры и риск перекрёстного контакта на кухне.",
+      "enabled": true
+    }
+  ],
+  "segments": [
+    {
+      "id": "b_garden",
+      "sectionId": "bar",
+      "name": "🍒 Царский сад",
+      "description": "Садовые ягоды и фрукты (24 позиции)."
+    },
+    {
+      "id": "b_herbs",
+      "sectionId": "bar",
+      "name": "🌿 Целебные травы",
+      "description": "Травяные, цветочные и ботанические настойки (25 позиций)."
+    },
+    {
+      "id": "b_exotic",
+      "sectionId": "bar",
+      "name": "🥭 Заморские фрукты",
+      "description": "Тропические и экзотические плоды (31 позиция)."
+    },
+    {
+      "id": "b_citrus",
+      "sectionId": "bar",
+      "name": "🍋 Оранжерея",
+      "description": "Цитрусовые и яркие фруктовые настойки (14 позиций)."
+    },
+    {
+      "id": "b_veggies",
+      "sectionId": "bar",
+      "name": "🥕 Царский огород",
+      "description": "Овощные, пряные и гастрономические настойки (10 позиций)."
+    },
+    {
+      "id": "b_classic",
+      "sectionId": "bar",
+      "name": "🥃 Старая гвардия",
+      "description": "Классические крепкие и традиционные настойки (15 позиций)."
+    },
+    {
+      "id": "b_berries",
+      "sectionId": "bar",
+      "name": "🫐 Дикая ягода",
+      "description": "Лесные и северные дикие ягоды (26 позиций)."
+    },
+    {
+      "id": "b_conifers",
+      "sectionId": "bar",
+      "name": "🌲 Хвойные",
+      "description": "Смолистые и хвойные настойки (3 позиции)."
+    },
+    {
+      "id": "b_mushrooms",
+      "sectionId": "bar",
+      "name": "🍄 Грибы",
+      "description": "Грибные настойки с нотами умами (2 позиции)."
+    },
+    {
+      "id": "b_nuts",
+      "sectionId": "bar",
+      "name": "🌰 Орехи",
+      "description": "Ореховые, сливочные и какао-настойки (7 позиций)."
+    },
+    {
+      "id": "b_roots",
+      "sectionId": "bar",
+      "name": "🫚 Корни",
+      "description": "Терпкие, согревающие и острые настойки на кореньях (9 позиций)."
+    },
+    {
+      "id": "b_sweet",
+      "sectionId": "bar",
+      "name": "🍮 Сладкое царство",
+      "description": "Сливочные, десертные и ликёрные позиции (13 позиций)."
+    },
+    {
+      "id": "k_salads",
+      "sectionId": "kitchen",
+      "name": "🥗 Салаты",
+      "description": "Раздел кухни: Салаты (6 позиций)."
+    },
+    {
+      "id": "k_cold",
+      "sectionId": "kitchen",
+      "name": "🧊 Холодные закуски",
+      "description": "Раздел кухни: Холодные закуски (9 позиций)."
+    },
+    {
+      "id": "k_hot_app",
+      "sectionId": "kitchen",
+      "name": "🔥 Горячие закуски",
+      "description": "Раздел кухни: Горячие закуски (7 позиций)."
+    },
+    {
+      "id": "k_soups",
+      "sectionId": "kitchen",
+      "name": "🍲 Супы",
+      "description": "Раздел кухни: Супы (4 позиции)."
+    },
+    {
+      "id": "k_mains",
+      "sectionId": "kitchen",
+      "name": "🍖 Горячие блюда",
+      "description": "Раздел кухни: Горячие блюда (12 позиций)."
+    },
+    {
+      "id": "k_steaks",
+      "sectionId": "kitchen",
+      "name": "🥩 Стейки",
+      "description": "Раздел кухни: Стейки и наборы (6 позиций)."
+    },
+    {
+      "id": "k_bruschetta",
+      "sectionId": "kitchen",
+      "name": "🥖 Брускетты",
+      "description": "Раздел кухни: Брускетты и тапасы (3 позиции)."
+    },
+    {
+      "id": "k_sides",
+      "sectionId": "kitchen",
+      "name": "🍟 Гарниры",
+      "description": "Раздел кухни: Гарниры (5 позиций)."
+    },
+    {
+      "id": "k_national",
+      "sectionId": "kitchen",
+      "name": "🥟 Национальные блюда",
+      "description": "Раздел кухни: Национальные блюда (7 позиций)."
+    },
+    {
+      "id": "k_bread",
+      "sectionId": "kitchen",
+      "name": "🍞 Хлеб",
+      "description": "Раздел кухни: Хлеб (2 позиции)."
+    },
+    {
+      "id": "k_desserts",
+      "sectionId": "kitchen",
+      "name": "🍰 Десерты",
+      "description": "Раздел кухни: Десерты (3 позиции)."
+    },
+    {
+      "id": "k_sauces",
+      "sectionId": "kitchen",
+      "name": "🥣 Соусы",
+      "description": "Раздел кухни: Соусы (4 позиции)."
+    }
+  ],
+  "items": [
+    {
+      "id": "b001",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Чёрная смородина",
+      "strength": "25–27°",
+      "taste": "кисло-сладкая, ягодная",
+      "description": ""
+    },
+    {
+      "id": "b002",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Пряная груша",
+      "strength": "22–26°",
+      "taste": "сладкая, пряная",
+      "description": "Груша с корицей, бадьяном и гвоздикой."
+    },
+    {
+      "id": "b003",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Алыча",
+      "strength": "25–27°",
+      "taste": "кисло-сладкая, медовая",
+      "description": "Разновидность сливы."
+    },
+    {
+      "id": "b004",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Гранат",
+      "strength": "25–27°",
+      "taste": "кислая, терпкая",
+      "description": ""
+    },
+    {
+      "id": "b005",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Персик",
+      "strength": "25–27°",
+      "taste": "сладкая, бархатистая",
+      "description": ""
+    },
+    {
+      "id": "b006",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Слива",
+      "strength": "26–27°",
+      "taste": "сладкая, древесная",
+      "description": ""
+    },
+    {
+      "id": "b007",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Абрикос",
+      "strength": "25–28°",
+      "taste": "сладкая, медовая",
+      "description": ""
+    },
+    {
+      "id": "b008",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Крыжовник",
+      "strength": "26–28°",
+      "taste": "кислая, терпкая",
+      "description": ""
+    },
+    {
+      "id": "b009",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Клубника",
+      "strength": "25–27°",
+      "taste": "сладкая, ванильная",
+      "description": ""
+    },
+    {
+      "id": "b010",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Облепиха",
+      "strength": "27–29°",
+      "taste": "кисло-сладкая, терпкая",
+      "description": ""
+    },
+    {
+      "id": "b011",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Красная смородина",
+      "strength": "26–28°",
+      "taste": "кислая, освежающая",
+      "description": ""
+    },
+    {
+      "id": "b012",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Малина",
+      "strength": "25–27°",
+      "taste": "сладкая, ягодная",
+      "description": ""
+    },
+    {
+      "id": "b013",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Ежемалина",
+      "strength": "28–30°",
+      "taste": "сладкая, терпкая",
+      "description": "Гибрид ежевики и малины."
+    },
+    {
+      "id": "b014",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Ежевика",
+      "strength": "27–29°",
+      "taste": "сладкая, терпкая",
+      "description": ""
+    },
+    {
+      "id": "b015",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Дыня",
+      "strength": "22–24°",
+      "taste": "сладкая, медовая",
+      "description": ""
+    },
+    {
+      "id": "b016",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Груша",
+      "strength": "25–27°",
+      "taste": "сладкая, фруктовая",
+      "description": ""
+    },
+    {
+      "id": "b017",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Айва",
+      "strength": "26–28°",
+      "taste": "сладкая, терпкая",
+      "description": "Фрукт, напоминающий яблоко и грушу."
+    },
+    {
+      "id": "b018",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Арбуз",
+      "strength": "22–24°",
+      "taste": "сладкая, освежающая",
+      "description": ""
+    },
+    {
+      "id": "b019",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Вишня",
+      "strength": "26–28°",
+      "taste": "кисло-сладкая, миндальная",
+      "description": ""
+    },
+    {
+      "id": "b020",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Копчёная груша",
+      "strength": "27–29°",
+      "taste": "сладкая, дымная",
+      "description": ""
+    },
+    {
+      "id": "b021",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Клубника с перцем",
+      "strength": "26–28°",
+      "taste": "сладкая, острая",
+      "description": ""
+    },
+    {
+      "id": "b022",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Яблочная",
+      "strength": "27–28°",
+      "taste": "кисло-сладкая, медовая",
+      "description": ""
+    },
+    {
+      "id": "b023",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Малина на джине",
+      "strength": "26–27°",
+      "taste": "ягодная, хвойная",
+      "description": ""
+    },
+    {
+      "id": "b024",
+      "sectionId": "bar",
+      "segmentId": "b_garden",
+      "name": "Мятная малина",
+      "strength": "25–27°",
+      "taste": "сладкая, освежающая",
+      "description": ""
+    },
+    {
+      "id": "b025",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Копеечник",
+      "strength": "н/д",
+      "taste": "травяная, медовая",
+      "description": "Алтайское растение, красный корень."
+    },
+    {
+      "id": "b026",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Стрижамент",
+      "strength": "н/д",
+      "taste": "горько-сладкая, травяная",
+      "description": "Традиционная ставропольская настойка на сборе трав, названная в честь горы."
+    },
+    {
+      "id": "b027",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Тархун",
+      "strength": "30–33°",
+      "taste": "сладкая, освежающая",
+      "description": "Эстрагон — трава для одноимённого лимонада."
+    },
+    {
+      "id": "b028",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Саган-Дайля",
+      "strength": "30–33°",
+      "taste": "травяная, горьковатая",
+      "description": "Байкальское растение, рододендрон Адамса."
+    },
+    {
+      "id": "b029",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Укроп",
+      "strength": "30–33°",
+      "taste": "травяная, свежая",
+      "description": ""
+    },
+    {
+      "id": "b030",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Алоэ",
+      "strength": "26–28°",
+      "taste": "горьковатая, цитрусовая",
+      "description": "Растение с мясистыми листьями."
+    },
+    {
+      "id": "b031",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Базилик",
+      "strength": "28–30°",
+      "taste": "пряная, перечная",
+      "description": ""
+    },
+    {
+      "id": "b032",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Иван-чай",
+      "strength": "30–32°",
+      "taste": "цветочная, медовая",
+      "description": "Кипрей — растение для традиционного русского чая."
+    },
+    {
+      "id": "b033",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Лаванда",
+      "strength": "30–32°",
+      "taste": "цветочная, сладкая",
+      "description": ""
+    },
+    {
+      "id": "b034",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Роза",
+      "strength": "30–32°",
+      "taste": "цветочная, медовая",
+      "description": ""
+    },
+    {
+      "id": "b035",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Фиалка",
+      "strength": "30–32°",
+      "taste": "цветочная, сладкая",
+      "description": ""
+    },
+    {
+      "id": "b036",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Розмарин",
+      "strength": "28–30°",
+      "taste": "хвойная, пряная",
+      "description": "Средиземноморская ароматная трава."
+    },
+    {
+      "id": "b037",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Кактус",
+      "strength": "25–27°",
+      "taste": "сладкая, травяная",
+      "description": ""
+    },
+    {
+      "id": "b038",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Иссоп",
+      "strength": "30–32°",
+      "taste": "пряная, горьковатая",
+      "description": "Ароматная трава, напоминающая мяту."
+    },
+    {
+      "id": "b039",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Чёрный тмин",
+      "strength": "32–34°",
+      "taste": "перечная, ореховая",
+      "description": "Пряные семена чернушки посевной."
+    },
+    {
+      "id": "b040",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Щавель",
+      "strength": "28–30°",
+      "taste": "кислая, травяная",
+      "description": ""
+    },
+    {
+      "id": "b041",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Чабрец",
+      "strength": "30–32°",
+      "taste": "пряная, медовая",
+      "description": "Ароматная трава из рода тимьян."
+    },
+    {
+      "id": "b042",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Хмель",
+      "strength": "32–34°",
+      "taste": "горькая, хлебная",
+      "description": "Растение для пивоварения."
+    },
+    {
+      "id": "b043",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Полынь",
+      "strength": "30–32°",
+      "taste": "горькая, пряная",
+      "description": "Горькая трава, используемая в абсенте."
+    },
+    {
+      "id": "b044",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Шалфей",
+      "strength": "28–30°",
+      "taste": "древесная, пряная",
+      "description": "Ароматное травянистое растение."
+    },
+    {
+      "id": "b045",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Тимьян",
+      "strength": "28–30°",
+      "taste": "пряная, древесная",
+      "description": "Душистая трава-приправа."
+    },
+    {
+      "id": "b046",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Мятный ликёр",
+      "strength": "25–28°",
+      "taste": "сладкая, охлаждающая",
+      "description": ""
+    },
+    {
+      "id": "b047",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Анисовая",
+      "strength": "25–28°",
+      "taste": "сладкая, пряная",
+      "description": "Настойка на семенах аниса."
+    },
+    {
+      "id": "b048",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Берёзовые почки",
+      "strength": "30–33°",
+      "taste": "терпкая, смолистая",
+      "description": ""
+    },
+    {
+      "id": "b049",
+      "sectionId": "bar",
+      "segmentId": "b_herbs",
+      "name": "Лемонграсс",
+      "strength": "27–29°",
+      "taste": "цитрусовая, травяная",
+      "description": "Лимонная трава, популярная в азиатской кухне."
+    },
+    {
+      "id": "b050",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Актинидия",
+      "strength": "н/д",
+      "taste": "сладкая, кисловатая",
+      "description": "Небольшой плод, родственник киви."
+    },
+    {
+      "id": "b051",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Маракуйя",
+      "strength": "н/д",
+      "taste": "кисло-сладкая, тропическая",
+      "description": ""
+    },
+    {
+      "id": "b052",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Каламанси",
+      "strength": "25°",
+      "taste": "кислая, освежающая",
+      "description": "Мелкий цитрус, напоминающий мандарин и лайм."
+    },
+    {
+      "id": "b053",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Фейхоа",
+      "strength": "23–25°",
+      "taste": "сладкая, освежающая",
+      "description": "Фрукт со вкусом ананаса, киви и земляники."
+    },
+    {
+      "id": "b054",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Сметанное яблоко",
+      "strength": "20–25°",
+      "taste": "кисло-сладкая, сливочная",
+      "description": "Гуанабана — тропический плод с белой мякотью."
+    },
+    {
+      "id": "b055",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Банан",
+      "strength": "20–25°",
+      "taste": "сладкая, сливочная",
+      "description": ""
+    },
+    {
+      "id": "b056",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Киви",
+      "strength": "20–25°",
+      "taste": "кислая, освежающая",
+      "description": ""
+    },
+    {
+      "id": "b057",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Манго",
+      "strength": "24–26°",
+      "taste": "сладкая, бархатистая",
+      "description": ""
+    },
+    {
+      "id": "b058",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Ананас",
+      "strength": "23–25°",
+      "taste": "кисло-сладкая, освежающая",
+      "description": ""
+    },
+    {
+      "id": "b059",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Гуава",
+      "strength": "25–28°",
+      "taste": "сладкая, терпкая",
+      "description": "Тропический фрукт, напоминающий грушу и клубнику."
+    },
+    {
+      "id": "b060",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Карамбола",
+      "strength": "24–26°",
+      "taste": "кисло-сладкая, цитрусовая",
+      "description": "Фрукт в форме пятиконечной звезды."
+    },
+    {
+      "id": "b061",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Кокос",
+      "strength": "24–26°",
+      "taste": "сливочная, ванильная",
+      "description": ""
+    },
+    {
+      "id": "b062",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Личи",
+      "strength": "24–26°",
+      "taste": "сладкая, цветочная",
+      "description": "Китайский фрукт с нотами винограда и розы."
+    },
+    {
+      "id": "b063",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Лонган",
+      "strength": "28–30°",
+      "taste": "медовая, терпкая",
+      "description": "Родственник личи, известный как глаз дракона."
+    },
+    {
+      "id": "b064",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Инжир",
+      "strength": "22–24°",
+      "taste": "медовая, карамельная",
+      "description": "Плод фигового дерева."
+    },
+    {
+      "id": "b065",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Банан-маракуйя",
+      "strength": "26–28°",
+      "taste": "сладкая, кисловатая",
+      "description": ""
+    },
+    {
+      "id": "b066",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Банан-клубника",
+      "strength": "20–25°",
+      "taste": "сладкая, сливочная",
+      "description": ""
+    },
+    {
+      "id": "b067",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Курасау",
+      "strength": "28–30°",
+      "taste": "горько-сладкая, цитрусовая",
+      "description": "Напиток по мотивам ликёра на апельсиновой цедре."
+    },
+    {
+      "id": "b068",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Папайя",
+      "strength": "26–28°",
+      "taste": "сладкая, тропическая",
+      "description": "Плод дынного дерева."
+    },
+    {
+      "id": "b069",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Гранадилла",
+      "strength": "26–28°",
+      "taste": "сладкая, медовая",
+      "description": "Более сладкий родственник маракуйи."
+    },
+    {
+      "id": "b070",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Томарилло",
+      "strength": "25°",
+      "taste": "кислая, терпкая",
+      "description": "Плод томатного дерева, напоминает помидор с фруктовыми нотами."
+    },
+    {
+      "id": "b071",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Тамаринд",
+      "strength": "25–28°",
+      "taste": "кисло-сладкая, карамельная",
+      "description": "Индийский финик, плод бобового дерева."
+    },
+    {
+      "id": "b072",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Маракуйя с халапеньо",
+      "strength": "26–28°",
+      "taste": "сладкая, острая",
+      "description": "Тропический фрукт с мексиканским перцем."
+    },
+    {
+      "id": "b073",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Инжир-абрикос",
+      "strength": "16–18°",
+      "taste": "медовая, карамельная",
+      "description": ""
+    },
+    {
+      "id": "b074",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Сападилло",
+      "strength": "25–28°",
+      "taste": "сладкая, карамельная",
+      "description": "Тропический фрукт, напоминающий грушу и финик."
+    },
+    {
+      "id": "b075",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Мушмулла",
+      "strength": "26–28°",
+      "taste": "кисло-сладкая, медовая",
+      "description": "Фрукт, напоминающий абрикос и яблоко."
+    },
+    {
+      "id": "b076",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Джекфрут",
+      "strength": "25–26°",
+      "taste": "сладкая, тропическая",
+      "description": "Крупный азиатский плод со вкусом банана, ананаса и манго."
+    },
+    {
+      "id": "b077",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Салак",
+      "strength": "26–27°",
+      "taste": "сладкая, вяжущая",
+      "description": "Змеиный фрукт с чешуйчатой кожурой."
+    },
+    {
+      "id": "b078",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Момордика",
+      "strength": "28–30°",
+      "taste": "сладко-горькая, пряная",
+      "description": "Индийский горький огурец."
+    },
+    {
+      "id": "b079",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Куруба",
+      "strength": "26–28°",
+      "taste": "кисло-сладкая, медовая",
+      "description": "Банановая маракуйя."
+    },
+    {
+      "id": "b080",
+      "sectionId": "bar",
+      "segmentId": "b_exotic",
+      "name": "Зизифус",
+      "strength": "25–28°",
+      "taste": "сладкая, ореховая",
+      "description": "Китайский финик, напоминающий яблоко."
+    },
+    {
+      "id": "b081",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Лимонно-имбирная",
+      "strength": "25°",
+      "taste": "кислая, острая",
+      "description": ""
+    },
+    {
+      "id": "b082",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Юдзу",
+      "strength": "25°",
+      "taste": "кислая, горьковатая",
+      "description": "Японский цитрус, напоминающий мандарин и лимон."
+    },
+    {
+      "id": "b083",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Каффирский лайм",
+      "strength": "29–31°",
+      "taste": "кисло-горькая, травяная",
+      "description": "Листья азиатского лайма, используемые в том-яме."
+    },
+    {
+      "id": "b084",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Лайм",
+      "strength": "25°",
+      "taste": "кислая, освежающая",
+      "description": ""
+    },
+    {
+      "id": "b085",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Грейпфрут",
+      "strength": "25°",
+      "taste": "горько-сладкая, цитрусовая",
+      "description": ""
+    },
+    {
+      "id": "b086",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Лимонная",
+      "strength": "25°",
+      "taste": "кисло-сладкая, цитрусовая",
+      "description": ""
+    },
+    {
+      "id": "b087",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Бергамот",
+      "strength": "25°",
+      "taste": "цитрусовая, пряная",
+      "description": "Ароматный цитрус для чая Earl Grey."
+    },
+    {
+      "id": "b088",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Мандарин",
+      "strength": "23–24°",
+      "taste": "сладкая, сочная",
+      "description": ""
+    },
+    {
+      "id": "b089",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Апельсин",
+      "strength": "26–27°",
+      "taste": "сладкая, цитрусовая",
+      "description": ""
+    },
+    {
+      "id": "b090",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Кумкват",
+      "strength": "26–28°",
+      "taste": "кисло-сладкая, горьковатая",
+      "description": "Миниатюрный цитрус, который едят с кожурой."
+    },
+    {
+      "id": "b091",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Лимончелло",
+      "strength": "23–25°",
+      "taste": "сладкая, лимонная",
+      "description": "Традиционный итальянский лимонный ликёр."
+    },
+    {
+      "id": "b092",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Лимон-мята",
+      "strength": "26–28°",
+      "taste": "кислая, освежающая",
+      "description": ""
+    },
+    {
+      "id": "b093",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Померанец",
+      "strength": "25–27°",
+      "taste": "горьковатая, цветочная",
+      "description": "Горький апельсин."
+    },
+    {
+      "id": "b094",
+      "sectionId": "bar",
+      "segmentId": "b_citrus",
+      "name": "Физалис",
+      "strength": "25–28°",
+      "taste": "кисло-сладкая, фруктовая",
+      "description": "Ягода в оболочке, напоминающей бумажный фонарик."
+    },
+    {
+      "id": "b095",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Ревень",
+      "strength": "28°",
+      "taste": "кислая, горьковатая",
+      "description": "Растение с кислыми съедобными стеблями."
+    },
+    {
+      "id": "b096",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Черемша",
+      "strength": "32–34°",
+      "taste": "острая, чесночная",
+      "description": "Дикий чеснок."
+    },
+    {
+      "id": "b097",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Чеснок",
+      "strength": "30–32°",
+      "taste": "острая, пикантная",
+      "description": ""
+    },
+    {
+      "id": "b098",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Артишок",
+      "strength": "27–29°",
+      "taste": "травяная, ореховая",
+      "description": "Съедобное нераскрывшееся соцветие растения."
+    },
+    {
+      "id": "b099",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Помидор",
+      "strength": "30–32°",
+      "taste": "кисло-сладкая, пряная",
+      "description": ""
+    },
+    {
+      "id": "b100",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Огурец",
+      "strength": "30–32°",
+      "taste": "свежая, перечная",
+      "description": ""
+    },
+    {
+      "id": "b101",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Пряная тыква",
+      "strength": "20–24°",
+      "taste": "сладкая, пряная",
+      "description": "Печёная тыква с корицей, гвоздикой и мускатом."
+    },
+    {
+      "id": "b102",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Чёрный чеснок",
+      "strength": "28–30°",
+      "taste": "сладкая, бальзамическая",
+      "description": "Выдержанный при особой температуре чеснок со вкусом чернослива и трюфеля."
+    },
+    {
+      "id": "b103",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Фенхель",
+      "strength": "30–32°",
+      "taste": "сладкая, анисовая",
+      "description": "Растение, напоминающее укроп с ароматом аниса."
+    },
+    {
+      "id": "b104",
+      "sectionId": "bar",
+      "segmentId": "b_veggies",
+      "name": "Сельдерей",
+      "strength": "27–29°",
+      "taste": "травяная, перечная",
+      "description": ""
+    },
+    {
+      "id": "b105",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Охотничья",
+      "strength": "30–32°",
+      "taste": "острая, дымная",
+      "description": "Традиционная пряная настойка с клюквой, брусникой, перцем и гвоздикой."
+    },
+    {
+      "id": "b106",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Панты марала",
+      "strength": "34–36°",
+      "taste": "горькая, крепкая",
+      "description": "Настойка на молодых неокостеневших рогах алтайского оленя."
+    },
+    {
+      "id": "b107",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Байкал",
+      "strength": "28–30°",
+      "taste": "травяная, хвойная",
+      "description": "Настойка с чабрецом, зверобоем и хвойными нотами."
+    },
+    {
+      "id": "b108",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Бехеровка",
+      "strength": "26–28°",
+      "taste": "пряная, травяная",
+      "description": "По мотивам чешского травяного ликёра с корицей и гвоздикой."
+    },
+    {
+      "id": "b109",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Бородинская",
+      "strength": "30–32°",
+      "taste": "хлебная, пряная",
+      "description": "Со вкусом чёрного бородинского хлеба, солода и тмина."
+    },
+    {
+      "id": "b110",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Зубровка",
+      "strength": "28–30°",
+      "taste": "травяная, горьковатая",
+      "description": "Традиционная настойка на душистой траве зубровке."
+    },
+    {
+      "id": "b111",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Егермейстер",
+      "strength": "26–28°",
+      "taste": "травяная, пряная",
+      "description": "По мотивам немецкого травяного ликёра."
+    },
+    {
+      "id": "b112",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Старка",
+      "strength": "28–30°",
+      "taste": "древесная, пряная",
+      "description": "Традиционный крепкий напиток с зерновыми, яблочными и дубовыми нотами."
+    },
+    {
+      "id": "b113",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Перцовка",
+      "strength": "30–32°",
+      "taste": "жгучая, медовая",
+      "description": "Настойка на перце с мёдом."
+    },
+    {
+      "id": "b114",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Кюммель",
+      "strength": "н/д",
+      "taste": "пряная, сладковатая",
+      "description": "Традиционный европейский напиток на тмине."
+    },
+    {
+      "id": "b115",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "100 листьев",
+      "strength": "28–30°",
+      "taste": "травяная, освежающая",
+      "description": "Сбор ароматных трав, включая мяту, мелиссу, тимьян и шалфей."
+    },
+    {
+      "id": "b116",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Узо",
+      "strength": "28–30°",
+      "taste": "сладковатая, зерновая",
+      "description": "По мотивам традиционного греческого анисового алкоголя."
+    },
+    {
+      "id": "b117",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Подмор",
+      "strength": "32–34°",
+      "taste": "медовая, горьковатая",
+      "description": "Настойка на высушенных погибших пчёлах."
+    },
+    {
+      "id": "b118",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Янтарная",
+      "strength": "34–36°",
+      "taste": "солодовая, ореховая",
+      "description": "Ноты солодовой патоки, печёного яблока и грецкого ореха."
+    },
+    {
+      "id": "b119",
+      "sectionId": "bar",
+      "segmentId": "b_classic",
+      "name": "Ром",
+      "strength": "35°",
+      "taste": "карамельная, дымная",
+      "description": "По мотивам рома с нотами ванили, дуба и специй."
+    },
+    {
+      "id": "b120",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Красника",
+      "strength": "25–27°",
+      "taste": "горьковатая, терпкая",
+      "description": "Дальневосточная ягода, известная как клоповка."
+    },
+    {
+      "id": "b121",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Морошка",
+      "strength": "25–27°",
+      "taste": "кисло-сладкая, ягодная",
+      "description": "Северная янтарная ягода, напоминающая малину."
+    },
+    {
+      "id": "b122",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Ирга",
+      "strength": "27–29°",
+      "taste": "сладкая, терпкая",
+      "description": "Тёмно-синяя ягода, напоминающая чернику."
+    },
+    {
+      "id": "b123",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Голубика",
+      "strength": "25–27°",
+      "taste": "сладкая, кисловатая",
+      "description": ""
+    },
+    {
+      "id": "b124",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Годжи",
+      "strength": "25–27°",
+      "taste": "сладковатая, терпкая",
+      "description": "Красные продолговатые ягоды дерезы."
+    },
+    {
+      "id": "b125",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Лимонник",
+      "strength": "25–27°",
+      "taste": "цитрусовая, терпкая",
+      "description": "Дальневосточная лиана с красными ягодами."
+    },
+    {
+      "id": "b126",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Барбарис",
+      "strength": "26–28°",
+      "taste": "кисло-сладкая, пряная",
+      "description": "Красная продолговатая ягода со вкусом одноимённых конфет."
+    },
+    {
+      "id": "b127",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Боярышник",
+      "strength": "30–32°",
+      "taste": "терпкая, горьковатая",
+      "description": "Красные плоды дикорастущего кустарника."
+    },
+    {
+      "id": "b128",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Бузина",
+      "strength": "28–30°",
+      "taste": "цветочная, терпкая",
+      "description": "Ягоды кустарника бузины."
+    },
+    {
+      "id": "b129",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Брусника",
+      "strength": "26–28°",
+      "taste": "кисло-сладкая, ванильная",
+      "description": ""
+    },
+    {
+      "id": "b130",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Вороника",
+      "strength": "26–28°",
+      "taste": "терпкая, смолистая",
+      "description": "Северная чёрная ягода, известная как шикша."
+    },
+    {
+      "id": "b131",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Калина",
+      "strength": "28–30°",
+      "taste": "терпкая, медовая",
+      "description": ""
+    },
+    {
+      "id": "b132",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Рябина",
+      "strength": "28–30°",
+      "taste": "терпкая, пряная",
+      "description": ""
+    },
+    {
+      "id": "b133",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Клюква",
+      "strength": "н/д",
+      "taste": "кисло-сладкая, терпкая",
+      "description": ""
+    },
+    {
+      "id": "b134",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Черноплодка",
+      "strength": "26–28°",
+      "taste": "сладкая, терпкая",
+      "description": "Арония, известная как черноплодная рябина."
+    },
+    {
+      "id": "b135",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Шиповник",
+      "strength": "28–30°",
+      "taste": "кислая, медовая",
+      "description": "Плоды дикой розы."
+    },
+    {
+      "id": "b136",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Черёмуха",
+      "strength": "27–29°",
+      "taste": "миндальная, сладкая",
+      "description": "Тёмная ягода с характерным миндальным ароматом."
+    },
+    {
+      "id": "b137",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Жимолость",
+      "strength": "28–30°",
+      "taste": "сладкая, терпкая",
+      "description": "Продолговатая синяя ягода, напоминающая чернику."
+    },
+    {
+      "id": "b138",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Земляника",
+      "strength": "25–27°",
+      "taste": "сладкая, медовая",
+      "description": ""
+    },
+    {
+      "id": "b139",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Тутовник",
+      "strength": "30–32°",
+      "taste": "медовая, терпкая",
+      "description": "Плод тутового дерева."
+    },
+    {
+      "id": "b140",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Дикий виноград",
+      "strength": "26–28°",
+      "taste": "кисло-сладкая, терпкая",
+      "description": ""
+    },
+    {
+      "id": "b141",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Шелковица",
+      "strength": "28–30°",
+      "taste": "сладкая, медовая",
+      "description": "Другое название тутовника."
+    },
+    {
+      "id": "b142",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Черника",
+      "strength": "27–29°",
+      "taste": "сладкая, терпкая",
+      "description": ""
+    },
+    {
+      "id": "b143",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Тёрн",
+      "strength": "26–28°",
+      "taste": "терпкая, кисловатая",
+      "description": "Дикая колючая слива."
+    },
+    {
+      "id": "b144",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Кизил",
+      "strength": "25–27°",
+      "taste": "кисло-сладкая, терпкая",
+      "description": "Красная продолговатая ягода, напоминающая кислую вишню."
+    },
+    {
+      "id": "b145",
+      "sectionId": "bar",
+      "segmentId": "b_berries",
+      "name": "Боярышник с перцем",
+      "strength": "30–32°",
+      "taste": "терпкая, жгучая",
+      "description": ""
+    },
+    {
+      "id": "b146",
+      "sectionId": "bar",
+      "segmentId": "b_conifers",
+      "name": "Сосновые шишки",
+      "strength": "30–32°",
+      "taste": "смолистая, сладкая",
+      "description": ""
+    },
+    {
+      "id": "b147",
+      "sectionId": "bar",
+      "segmentId": "b_conifers",
+      "name": "Можжевельник",
+      "strength": "30–32°",
+      "taste": "хвойная, пряная",
+      "description": "Хвойный кустарник, ягоды которого используют в джине."
+    },
+    {
+      "id": "b148",
+      "sectionId": "bar",
+      "segmentId": "b_conifers",
+      "name": "Сосновые почки",
+      "strength": "32–34°",
+      "taste": "хвойная, терпкая",
+      "description": ""
+    },
+    {
+      "id": "b149",
+      "sectionId": "bar",
+      "segmentId": "b_mushrooms",
+      "name": "Шиитаке",
+      "strength": "33°",
+      "taste": "грибная, древесная",
+      "description": "Восточноазиатский гриб с насыщенным вкусом умами."
+    },
+    {
+      "id": "b150",
+      "sectionId": "bar",
+      "segmentId": "b_mushrooms",
+      "name": "Лисички",
+      "strength": "33°",
+      "taste": "грибная, пряная",
+      "description": ""
+    },
+    {
+      "id": "b151",
+      "sectionId": "bar",
+      "segmentId": "b_nuts",
+      "name": "Кедр",
+      "strength": "30–33°",
+      "taste": "хвойная, смолистая",
+      "description": ""
+    },
+    {
+      "id": "b152",
+      "sectionId": "bar",
+      "segmentId": "b_nuts",
+      "name": "Ореховая",
+      "strength": "30–33°",
+      "taste": "ореховая, пряная",
+      "description": ""
+    },
+    {
+      "id": "b153",
+      "sectionId": "bar",
+      "segmentId": "b_nuts",
+      "name": "Пекан",
+      "strength": "30–33°",
+      "taste": "ореховая, сливочная",
+      "description": "Американский орех, напоминающий грецкий, но более нежный и сладкий."
+    },
+    {
+      "id": "b154",
+      "sectionId": "bar",
+      "segmentId": "b_nuts",
+      "name": "Макадамия",
+      "strength": "30–33°",
+      "taste": "сливочная, сладкая",
+      "description": "Австралийский орех с маслянистым вкусом."
+    },
+    {
+      "id": "b155",
+      "sectionId": "bar",
+      "segmentId": "b_nuts",
+      "name": "Грецкий орех",
+      "strength": "32–34°",
+      "taste": "ореховая, горьковатая",
+      "description": ""
+    },
+    {
+      "id": "b156",
+      "sectionId": "bar",
+      "segmentId": "b_nuts",
+      "name": "Фисташка",
+      "strength": "18–22°",
+      "taste": "сливочная, карамельная",
+      "description": ""
+    },
+    {
+      "id": "b157",
+      "sectionId": "bar",
+      "segmentId": "b_nuts",
+      "name": "Какао-бобы",
+      "strength": "32–34°",
+      "taste": "шоколадная, горькая",
+      "description": "Семена какао-дерева, из которых производят шоколад."
+    },
+    {
+      "id": "b158",
+      "sectionId": "bar",
+      "segmentId": "b_roots",
+      "name": "Топинамбур",
+      "strength": "25–27°",
+      "taste": "медовая, горьковатая",
+      "description": "Земляная груша, клубень со сладковатым ореховым вкусом."
+    },
+    {
+      "id": "b159",
+      "sectionId": "bar",
+      "segmentId": "b_roots",
+      "name": "Японский хрен",
+      "strength": "34°",
+      "taste": "острая, травяная",
+      "description": "Васаби — японская острая приправа."
+    },
+    {
+      "id": "b160",
+      "sectionId": "bar",
+      "segmentId": "b_roots",
+      "name": "Золотой корень",
+      "strength": "32–34°",
+      "taste": "медовая, терпкая",
+      "description": "Родиола розовая, горное травянистое растение."
+    },
+    {
+      "id": "b161",
+      "sectionId": "bar",
+      "segmentId": "b_roots",
+      "name": "Калган",
+      "strength": "32–34°",
+      "taste": "древесная, пряная",
+      "description": "Корневище лапчатки, используемое в традиционных настойках."
+    },
+    {
+      "id": "b162",
+      "sectionId": "bar",
+      "segmentId": "b_roots",
+      "name": "Имбирная",
+      "strength": "30–32°",
+      "taste": "острая, медовая",
+      "description": ""
+    },
+    {
+      "id": "b163",
+      "sectionId": "bar",
+      "segmentId": "b_roots",
+      "name": "Женьшень",
+      "strength": "34–35°",
+      "taste": "горькая, древесная",
+      "description": "Восточноазиатское растение, известное как корень жизни."
+    },
+    {
+      "id": "b164",
+      "sectionId": "bar",
+      "segmentId": "b_roots",
+      "name": "Хреновуха",
+      "strength": "30–32°",
+      "taste": "острая, медовая",
+      "description": "Традиционная русская настойка на хрене."
+    },
+    {
+      "id": "b165",
+      "sectionId": "bar",
+      "segmentId": "b_roots",
+      "name": "Пастернак",
+      "strength": "32–35°",
+      "taste": "ореховая, пряная",
+      "description": "Светлый корнеплод, напоминающий морковь."
+    },
+    {
+      "id": "b166",
+      "sectionId": "bar",
+      "segmentId": "b_roots",
+      "name": "Липовая с имбирём",
+      "strength": "28–30°",
+      "taste": "медовая, острая",
+      "description": ""
+    },
+    {
+      "id": "b167",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Солёная карамель",
+      "strength": "10–12°",
+      "taste": "сладко-солёная, сливочная",
+      "description": ""
+    },
+    {
+      "id": "b168",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Крем-лимончелло",
+      "strength": "10–18°",
+      "taste": "лимонная, сливочная",
+      "description": "Сливочная разновидность итальянского лимонного ликёра."
+    },
+    {
+      "id": "b169",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Малина на сливках",
+      "strength": "10–18°",
+      "taste": "сладкая, сливочная",
+      "description": ""
+    },
+    {
+      "id": "b170",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Вишня на сливках",
+      "strength": "10–18°",
+      "taste": "ягодная, сливочная",
+      "description": ""
+    },
+    {
+      "id": "b171",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Малиновый ликёр",
+      "strength": "10–18°",
+      "taste": "сладкая, ягодная",
+      "description": ""
+    },
+    {
+      "id": "b172",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Сливочный абрикос",
+      "strength": "10–18°",
+      "taste": "сладкая, сливочная",
+      "description": ""
+    },
+    {
+      "id": "b173",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Клубника на сливках",
+      "strength": "10–18°",
+      "taste": "сладкая, сливочная",
+      "description": ""
+    },
+    {
+      "id": "b174",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Ксю Ксю",
+      "strength": "10–18°",
+      "taste": "клубничная, сладкая",
+      "description": "По мотивам немецкого клубничного ликёра XuXu."
+    },
+    {
+      "id": "b175",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Мята на сливках",
+      "strength": "14–18°",
+      "taste": "сливочная, охлаждающая",
+      "description": ""
+    },
+    {
+      "id": "b176",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Штрудель",
+      "strength": "22–24°",
+      "taste": "яблочная, пряная",
+      "description": "Со вкусом яблочной выпечки с корицей."
+    },
+    {
+      "id": "b177",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Сливочная маракуйя",
+      "strength": "18–20°",
+      "taste": "кисло-сладкая, сливочная",
+      "description": ""
+    },
+    {
+      "id": "b178",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Кофейный ликёр",
+      "strength": "16–18°",
+      "taste": "кофейная, карамельная",
+      "description": ""
+    },
+    {
+      "id": "b179",
+      "sectionId": "bar",
+      "segmentId": "b_sweet",
+      "name": "Шоколад",
+      "strength": "18–20°",
+      "taste": "шоколадная, карамельная",
+      "description": ""
+    },
+    {
+      "id": "k01",
+      "sectionId": "kitchen",
+      "segmentId": "k_salads",
+      "name": "Греческий салат с муссом из сыра фета",
+      "ingredients": "Перец болгарский запеченый, Томаты свежие, Огурцы без кожуры, Оливки к/с, Лук красный очищенный, Каперсы к/с, Шпинат, Заправка на греческий, Мусс фета греческий, Перец розовый, Специи в асс, Масло зеленое.",
+      "prepBreakdown": [
+        "Заправка на греческий: Уксус Хересный, Сахарный песок, Масло оливковое, Соль, Специи в асс.",
+        "Мусс фета греческий: Сыр Фета, Молоко, Сливки 33%, Сыр Пармезан.",
+        "Заправка на греческий новый: Уксус Хересный, Сахарный песок, Масло оливковое, Соль, Специи в асс.",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА)."
+      ],
+      "allergens": "молоко",
+      "checkLabels": "",
+      "staffNotes": "Мусс содержит фету, молоко, сливки и пармезан."
+    },
+    {
+      "id": "k02",
+      "sectionId": "kitchen",
+      "segmentId": "k_salads",
+      "name": "Оливье \"Петровский\" с языком",
+      "ingredients": "Морковь запеченная, Картофель запеченный, Яйцо куриное, шт, Листья Айсберга, Огурцы без кожуры, Корнишоны к/с, Язык говяжий отварной и очищенный, Соль, Специи в асс, Заправка на салат Оливье, Лук жемчуг к/с маринованный, Горчица зернистая, Огурцы тар тар, Горох с/м.",
+      "prepBreakdown": [
+        "Заправка на салат Оливье: Соус Айоли, Горчица столовая, Фреш лимона, Соль.",
+        "Язык говяжий отварной и очищенный: Язык говяжий, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Лавровый лист, ПФ Чеснок очищенный, Соль, Специи в асс.",
+        "Лук жемчуг к/с маринованный: Лук жемчуг к/с, ПФ Фреш свекла, Уксус винный, Сахарный песок, Соль.",
+        "Соус Айоли: Желток яичный, Масло растительное, Соль, ПФ Фреш лимона."
+      ],
+      "allergens": "яйцо; горчица",
+      "checkLabels": "Огурцы тар тар",
+      "staffNotes": "Айоли по ПФ готовится на яичном желтке, растительном масле и лимонном фреше."
+    },
+    {
+      "id": "k03",
+      "sectionId": "kitchen",
+      "segmentId": "k_salads",
+      "name": "Оливье со скумбрией",
+      "ingredients": "Морковь запеченная, Картофель запеченный, Огурцы без кожуры, Яйцо куриное, шт, Листья Айсберга, Скумбрия г/к, Соус айоли спайси, Огурцы тар тар, Горох с/м, Кунжут Кимчи.",
+      "prepBreakdown": [
+        "Соус айоли спайси: Майонез Хелманс, Соус Терияки, Соус Шрирача, Масло чесночное, Соус Кимчи, Масло кунжутное.",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль."
+      ],
+      "allergens": "яйцо; рыба; кунжут",
+      "checkLabels": "Майонез Хелманс, Соус Терияки, Соус Кимчи, Кунжут Кимчи, Огурцы тар тар",
+      "staffNotes": "Острый айоли содержит майонез, терияки, шрирачу, кимчи и кунжутное масло."
+    },
+    {
+      "id": "k04",
+      "sectionId": "kitchen",
+      "segmentId": "k_salads",
+      "name": "Стейк-салат \"От мясника\"",
+      "ingredients": "Шпинат, Листья Романо, Перец болгарский запеченый, Лук красный очищенный, Соус шея, Мясника, Соус Устричный, Кунжут Кимчи.",
+      "prepBreakdown": [
+        "Соус шея: Соус Свит Чили/т, Соус соевый (концетрат), Мед, Соус Кимчи."
+      ],
+      "allergens": "моллюски; кунжут; соя",
+      "checkLabels": "Соус Кимчи, Кунжут Кимчи",
+      "staffNotes": "В соус «Шея» входят сладкий чили, соевый соус, мёд и кимчи."
+    },
+    {
+      "id": "k05",
+      "sectionId": "kitchen",
+      "segmentId": "k_salads",
+      "name": "Хрустящий романо с креветкой",
+      "ingredients": "Микс салата на цезарь, Соус Цезарь, Креветки тигровые очищенные, Масло чесночное, Масло растительное, Соус Свит Чили/т, Сыр Пармезан, Гренки на цезарь, Масло зеленое.",
+      "prepBreakdown": [
+        "Соус Цезарь: Соус Айоли, Масло оливковое, Сыр Дор Блю/Рокфорти, Сыр Пармезан, Чеснок очищенный, Сметана, Соус Ворчестер, Соус рыбный, Килька (анчоус) к/с (100 гр сух).",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА).",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль.",
+        "Соус Айоли: Желток яичный, Масло растительное, Соль, ПФ Фреш лимона.",
+        "Гренки на цезарь: Багет мини, Специи в асс, Соль, Специи в асс, Масло растительное."
+      ],
+      "allergens": "молоко; яйцо; рыба; ракообразные; глютен",
+      "checkLabels": "Соус Ворчестер",
+      "staffNotes": "Соус «Цезарь» содержит анчоус, рыбный соус, яйцо и молочные продукты."
+    },
+    {
+      "id": "k06",
+      "sectionId": "kitchen",
+      "segmentId": "k_salads",
+      "name": "Хрустящий романо с курицей",
+      "ingredients": "Микс салата на цезарь, Соус Цезарь, Грудка куриная су вид, Масло чесночное, Масло растительное, Гренки на цезарь, Масло зеленое, Сыр Пармезан.",
+      "prepBreakdown": [
+        "Соус Цезарь: Соус Айоли, Масло оливковое, Сыр Дор Блю/Рокфорти, Сыр Пармезан, Чеснок очищенный, Сметана, Соус Ворчестер, Соус рыбный, Килька (анчоус) к/с (100 гр сух).",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА).",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль.",
+        "Соус Айоли: Желток яичный, Масло растительное, Соль, ПФ Фреш лимона.",
+        "Гренки на цезарь: Багет мини, Специи в асс, Соль, Специи в асс, Масло растительное."
+      ],
+      "allergens": "молоко; яйцо; рыба; глютен",
+      "checkLabels": "Соус Ворчестер",
+      "staffNotes": "Несмотря на курицу в названии, рыбные компоненты присутствуют в соусе «Цезарь»."
+    },
+    {
+      "id": "k07",
+      "sectionId": "kitchen",
+      "segmentId": "k_cold",
+      "name": "Говядина под соусом Тоннато",
+      "ingredients": "Оковалок на Вителло, Соус Вителло тонато, Томаты вяленые к/с, Каперсы к/с, Лук красный очищенный, Масло копченое, Горчица зернистая.",
+      "prepBreakdown": [
+        "Соус Вителло тонато: Тунец к/с, Соус Айоли, Сыр Пармезан, Уксус винный, Каперсы к/с, Килька (анчоус) к/с (100 гр сух), Соус Ворчестер, Соус рыбный.",
+        "Оковалок на Вителло: ПФ Говядина оковалок (зачистка), ПФ Чеснок очищенный, Специи в асс, ПФ Масло розмариновое, Соль.",
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Масло розмариновое: Масло растительное, ПФ Чеснок очищенный, ПФ Розмарин, ПФ Перец чили (зачистка).",
+        "Соус Айоли: Желток яичный, Масло растительное, Соль, ПФ Фреш лимона."
+      ],
+      "allergens": "молоко; яйцо; рыба; горчица",
+      "checkLabels": "Соус Ворчестер",
+      "staffNotes": "Мясная закуска содержит рыбные компоненты в соусе: тунец и анчоус."
+    },
+    {
+      "id": "k08",
+      "sectionId": "kitchen",
+      "segmentId": "k_cold",
+      "name": "Квашеная капуста \"Из погребка\"",
+      "ingredients": "Капуста квашеная, Ягоды в ассортименте с/м.",
+      "prepBreakdown": [],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "",
+      "staffNotes": "Конкретный вид ягод в ТТК не зафиксирован."
+    },
+    {
+      "id": "k09",
+      "sectionId": "kitchen",
+      "segmentId": "k_cold",
+      "name": "Мясное собрание \"Под Штофъ\"",
+      "ingredients": "Хлеб бородинский на гренки, Казылык, Язык отварной, Карбонад, Бастурма, Укроп, Мусс из хрена, Смалец, Лук зеленый, Кунжут Кимчи, Чили-чеснок.",
+      "prepBreakdown": [
+        "Мусс из хрена: Хрен сливочный, Сыр Креметта, Соль.",
+        "Смалец: Конина загривок коп/т, ПФ Масло чесночное, Специи в асс, Соль, ПФ Укроп (зачистка).",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль.",
+        "Чили-чеснок: ПФ Перец чили (зачистка), ПФ Чеснок очищенный, Масло растительное."
+      ],
+      "allergens": "молоко; глютен; кунжут",
+      "checkLabels": "Кунжут Кимчи",
+      "staffNotes": "Мусс из хрена содержит креметту, а смалец приготовлен из копчёного конского загривка."
+    },
+    {
+      "id": "k10",
+      "sectionId": "kitchen",
+      "segmentId": "k_cold",
+      "name": "Нежный паштет из куриной печени",
+      "ingredients": "Паштет из куриной печени, Варенье из груши, Фисташки обжаренные, Масло трюфельное, Чиабатта.",
+      "prepBreakdown": [
+        "Варенье из груши: ПФ Груши очищенные, Специи в асс, Специи в асс, Вермут для кухни, л, Сахарный песок, Специи в асс.",
+        "Паштет из куриной печени: ПФ Печень куриная маринованная, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Масло растительное, Масло сливочное дорогое, Соль, Специи в асс, Глутамат натрия, Вино для кухни, Сливки 33%, ПФ Чеснок очищенный, ПФ Бульон куриный, ПФ Тимьян, Мед.",
+        "Бульон куриный: Кости куриные, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Лавровый лист, Соль."
+      ],
+      "allergens": "молоко; глютен; фисташки",
+      "checkLabels": "Печень куриная маринованная",
+      "staffNotes": "В паштете указан мёд, а в грушевом варенье — вермут и пряности."
+    },
+    {
+      "id": "k11",
+      "sectionId": "kitchen",
+      "segmentId": "k_cold",
+      "name": "Огурцы в бурбоне",
+      "ingredients": "Огурцы в бурбоне.",
+      "prepBreakdown": [
+        "Огурцы в бурбоне: ПФ Огурцы свежие (зачистка), Виски для кухни, ПФ Чеснок очищенный, ПФ Морковь очищенная, Уксус яблочный, Сахарный песок, Специи в асс, Специи в асс, Специи в асс, Соль."
+      ],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "",
+      "staffNotes": "В составе ПФ указан виски для кухни; название конкретного бренда не закреплено."
+    },
+    {
+      "id": "k12",
+      "sectionId": "kitchen",
+      "segmentId": "k_cold",
+      "name": "Сельдь с картошечкой да луком",
+      "ingredients": "Сельдь филе соленая, Зелень экз в асс (РОЗМАРИН, ТИМЬЯН, БАЗИЛИК), Заправка медово горчичная, Лук красный маринованный, Укроп, Масло копченое, Картофель запеченный, Масло чесночное, Соль, Чиабатта.",
+      "prepBreakdown": [
+        "Заправка медово горчичная: Мед, Горчица зернистая, Фреш лимона, Масло растительное.",
+        "Картофель запеченный NEW: Картофель свежий, Соль, Специи в асс, Майонез Хелманс.",
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль."
+      ],
+      "allergens": "рыба; глютен; горчица",
+      "checkLabels": "Майонез Хелманс, Лук красный маринованный",
+      "staffNotes": "В заправку входят мёд, зернистая горчица, лимон и растительное масло."
+    },
+    {
+      "id": "k13",
+      "sectionId": "kitchen",
+      "segmentId": "k_cold",
+      "name": "Тар-тар из конины с костным мозгом и соусом чимичурри",
+      "ingredients": "Конина Кострец, Трюфельная эмульсия, Желток яичный, Яйцо перепеллиное, Грибы древесные, Кунжут Кимчи, Сыр Белпер Кнолле, Лук зеленый, Гренки бородинские на тар-тар, Масло трюфельное, Сыр Пармезан, Кости мозговые, кг, Соус Чимичури.",
+      "prepBreakdown": [
+        "Трюфельная эмульсия: Масло растительное, Горчица столовая, Соус креветочный, Сахарный песок, Паста трюфельная с шампиньонами.",
+        "Соус Чимичури: Масло растительное, Соус Свит Чили/т, Кинза, Петрушка, Перец чили, Фреш лайма.",
+        "Соус Чимичури (пробитый): Масло растительное, Соус Свит Чили/т, ПФ Кинза (зачистка), ПФ Петрушка (зачистка), ПФ Перец чили (зачистка), ПФ Фреш лайма."
+      ],
+      "allergens": "молоко; яйцо; ракообразные; глютен; горчица; кунжут",
+      "checkLabels": "Соус креветочный, Кунжут Кимчи",
+      "staffNotes": "Трюфельная эмульсия содержит горчицу и креветочный соус."
+    },
+    {
+      "id": "k14",
+      "sectionId": "kitchen",
+      "segmentId": "k_cold",
+      "name": "Форшмак \"Бородинский\"",
+      "ingredients": "Хлеб бородинский на тапасы, Форшмак, Килька (анчоус) к/с (100 гр сух), Чили-чеснок, Лук зеленый, Укроп.",
+      "prepBreakdown": [
+        "Форшмак: Сельдь филе соленая, ПФ Лук репчатый очищенный, Масло сливочное дорогое, ПФ Чиабатта, Яйцо куриное, шт, ПФ Фреш лимона, Молоко, Сыр плавленный, ПФ Пюре картофельное, Молоко, Сливки 33%.",
+        "Чили-чеснок: ПФ Перец чили (зачистка), ПФ Чеснок очищенный, Масло растительное."
+      ],
+      "allergens": "молоко; яйцо; рыба; глютен",
+      "checkLabels": "Пюре картофельное",
+      "staffNotes": "В ПФ форшмака указаны не только сельдь, но и яйцо, молоко, сливки и плавленый сыр."
+    },
+    {
+      "id": "k15",
+      "sectionId": "kitchen",
+      "segmentId": "k_cold",
+      "name": "Холодец с хреновым кремом",
+      "ingredients": "Холодец на 10 пор., Горчица зернистая, Мусс из хрена, Лук жемчуг к/с маринованный, Чиабатта.",
+      "prepBreakdown": [
+        "Мусс из хрена: Хрен сливочный, Сыр Креметта, Соль.",
+        "Холодец на 10 пор.: ПФ Говядина оковалок отварная, ПФ Чеснок очищенный, ПФ Укроп (зачистка), ПФ Бульон на холодец, Желатин листовой.",
+        "Лук жемчуг к/с маринованный: Лук жемчуг к/с, ПФ Фреш свекла, Уксус винный, Сахарный песок, Соль.",
+        "Бульон на холодец: Кости говяжьи, Курица тушка, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, ПФ Чеснок очищенный, Лавровый лист, Специи в асс, Специи в асс, Соль, ПФ Чеснок очищенный."
+      ],
+      "allergens": "молоко; глютен; горчица",
+      "checkLabels": "",
+      "staffNotes": "Бульон на холодец включает говяжьи кости и куриную тушку; крем содержит молочный сыр."
+    },
+    {
+      "id": "k16",
+      "sectionId": "kitchen",
+      "segmentId": "k_hot_app",
+      "name": "Гренки \"Бородинский хруст\"",
+      "ingredients": "Хлеб бородинский на гренки, Соус Шрирача, Соус Кимчи, Масло чесночное, Укроп, Сыр Пармезан, Соус Блю Чиз.",
+      "prepBreakdown": [
+        "Соус Блю Чиз: Сыр Дор Блю/Рокфорти, Сыр Чеддер, Сметана, Майонез Хелманс, Фреш лимона, Мак распаренный, Специи в асс.",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль."
+      ],
+      "allergens": "молоко; глютен",
+      "checkLabels": "Соус Кимчи, Майонез Хелманс",
+      "staffNotes": "Пикантность создают два соуса — кимчи и шрирача."
+    },
+    {
+      "id": "k17",
+      "sectionId": "kitchen",
+      "segmentId": "k_hot_app",
+      "name": "Жареные креветки",
+      "ingredients": "Креветки тигровые очищенные, Масло чесночное, Соль, Масло растительное, Соус на креветки жареные, Масло копченое, Перец чили, Кунжут Кимчи, Чиабатта, Кинза.",
+      "prepBreakdown": [
+        "Соус на креветки жареные: Соус Свит Чили/т, Соус Устричный, Сливки 33%, Бульон Хондаши, Соль.",
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль."
+      ],
+      "allergens": "молоко; рыба; ракообразные; моллюски; глютен; кунжут",
+      "checkLabels": "Бульон Хондаши, Кунжут Кимчи",
+      "staffNotes": "В соусе, помимо креветок, есть рыбная приправа хондаши и устричный соус."
+    },
+    {
+      "id": "k18",
+      "sectionId": "kitchen",
+      "segmentId": "k_hot_app",
+      "name": "Костный мозг с чимичурри",
+      "ingredients": "Кости мозговые, шт, Багет мини, Соус Чимичури.",
+      "prepBreakdown": [
+        "Соус Чимичури: Масло растительное, Соус Свит Чили/т, Кинза, Петрушка, Перец чили, Фреш лайма.",
+        "Соус Чимичури (пробитый): Масло растительное, Соус Свит Чили/т, ПФ Кинза (зачистка), ПФ Петрушка (зачистка), ПФ Перец чили (зачистка), ПФ Фреш лайма."
+      ],
+      "allergens": "глютен",
+      "checkLabels": "",
+      "staffNotes": "В этой версии чимичурри используется лаймовый фреш."
+    },
+    {
+      "id": "k19",
+      "sectionId": "kitchen",
+      "segmentId": "k_hot_app",
+      "name": "Острые крылышки Баффало",
+      "ingredients": "Крылья куриные маринованные, Панировка на крылья, Соус Баффало, Кунжут Кимчи, Соус Блю Чиз, Бульон куриный, Кинза.",
+      "prepBreakdown": [
+        "Соус Баффало: Кетчуп Хайнц, Масло сливочное, Сахарный песок, Чеснок очищенный, Специи в асс.",
+        "Соус Блю Чиз: Сыр Дор Блю/Рокфорти, Сыр Чеддер, Сметана, Майонез Хелманс, Фреш лимона, Мак распаренный, Специи в асс.",
+        "Бульон куриный: Кости куриные, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Лавровый лист, Соль."
+      ],
+      "allergens": "молоко; кунжут",
+      "checkLabels": "Кунжут Кимчи, Майонез Хелманс, Крылья куриные маринованные, Панировка на крылья",
+      "staffNotes": "В баффало входят кетчуп, сливочное масло, сахар, чеснок и кайенский перец."
+    },
+    {
+      "id": "k20",
+      "sectionId": "kitchen",
+      "segmentId": "k_hot_app",
+      "name": "Пивное собрание",
+      "ingredients": "Хлеб бородинский на гренки, Соус Шрирача, Соус Кимчи, Укроп, Сыр Пармезан, Крылья куриные маринованные, Панировка на крылья, Соус Баффало, Кунжут Кимчи, Палочки сырные зам, Картофель фри/т, Специи в асс, Бульон куриный, Соус Блю Чиз, Соус Свит Чили/т, Соус Тар-тар, Кинза.",
+      "prepBreakdown": [
+        "Соус Баффало: Кетчуп Хайнц, Масло сливочное, Сахарный песок, Чеснок очищенный, Специи в асс.",
+        "Соус Блю Чиз: Сыр Дор Блю/Рокфорти, Сыр Чеддер, Сметана, Майонез Хелманс, Фреш лимона, Мак распаренный, Специи в асс.",
+        "Соус Тар-тар: Майонез Хелманс, Кетчуп Хайнц, Корнишоны к/с, Укроп, Каперсы к/с, Перец болгарский, Специи в асс, Соль.",
+        "Бульон куриный: Кости куриные, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Лавровый лист, Соль."
+      ],
+      "allergens": "молоко; глютен; кунжут",
+      "checkLabels": "Соус Кимчи, Кунжут Кимчи, Палочки сырные зам, Майонез Хелманс, Крылья куриные маринованные, Панировка на крылья",
+      "staffNotes": "В составе сета три разных соуса, поэтому аллергенный состав проверяется для всего набора."
+    },
+    {
+      "id": "k21",
+      "sectionId": "kitchen",
+      "segmentId": "k_hot_app",
+      "name": "Свиные уши с кимчи и кунжутом",
+      "ingredients": "Уши свиные отварные и копченые, Соус Азия, Кунжут Кимчи, Специи в асс, Кинза, Перец чили.",
+      "prepBreakdown": [
+        "Соус Азия: Масло кунжутное, Масло оливковое, Соус Устричный, Соус Свит Чили/т, Соус соевый (концетрат), Мед, Соус Терияки.",
+        "Уши свиные отварные и копченые: Свинина уши, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Соль, Сахарный песок, Специи в асс, ПФ Тимьян, ПФ Розмарин, ПФ Чеснок очищенный, Масло растительное."
+      ],
+      "allergens": "моллюски; кунжут; соя",
+      "checkLabels": "Соус Терияки, Кунжут Кимчи",
+      "staffNotes": "Азиатский соус содержит кунжутное масло, устричный, соевый и терияки соусы, мёд."
+    },
+    {
+      "id": "k22",
+      "sectionId": "kitchen",
+      "segmentId": "k_hot_app",
+      "name": "Сырные палочки",
+      "ingredients": "Палочки сырные зам, Соус Свит Чили/т.",
+      "prepBreakdown": [],
+      "allergens": "молоко",
+      "checkLabels": "Палочки сырные зам",
+      "staffNotes": "В ТТК используются готовые сырные палочки; состав панировки проверяется по этикетке."
+    },
+    {
+      "id": "k23",
+      "sectionId": "kitchen",
+      "segmentId": "k_soups",
+      "name": "Наваристый борщ с говядиной",
+      "ingredients": "Борщ БАЗА, Чернослив копченый, Фреш свекла, Голяшка, Масло сливочное копченое, Соль, Сахарный песок, Специи в асс, Масло чесночное, Гренки на борщ, Соус Шрирача, Соус Кимчи, Смалец, Сметана, Масло копченое, Укроп, Лук зеленый, Бульон Япония.",
+      "prepBreakdown": [
+        "Смалец: Конина загривок коп/т, ПФ Масло чесночное, Специи в асс, Соль, ПФ Укроп (зачистка).",
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль.",
+        "Масло сливочное копченое: Масло сливочное дорогое.",
+        "Борщ БАЗА: ПФ Бульон говяжий, ПФ Брез на борщ, Лимоны, Лавровый лист, Специи в асс, Соль, Специи в асс, ПФ Чеснок очищенный, ПФ Капуста б/к (зачистка), Глутамат натрия, Специи в асс, ПФ Масло копченое, ПФ Фреш свекла, Сахарный песок.",
+        "Брез на борщ: ПФ Свекла запеченная, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Бульон Кнорр в асс, Соль, Сахарный песок, Масло растительное, ПФ Бульон куриный, Специи в асс, Специи в асс, Глутамат натрия, Томаты с/с к/с, Томатная паста, Уксус винный.",
+        "Бульон говяжий: Кости говяжьи, ПФ Морковь очищенная, ПФ Лук репчатый очищенный, Соль, Лавровый лист, Специи в асс.",
+        "Бульон куриный: Кости куриные, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Лавровый лист, Соль."
+      ],
+      "allergens": "молоко",
+      "checkLabels": "Бульон Кнорр в асс, Соус Кимчи, Бульон Япония, Гренки на борщ",
+      "staffNotes": "Говядина в супе и конина в смальце — разные мясные компоненты подачи."
+    },
+    {
+      "id": "k24",
+      "sectionId": "kitchen",
+      "segmentId": "k_soups",
+      "name": "Рыбная солянка с расстегаем",
+      "ingredients": "База рыбная солянка, Судак, Кальмар (марин), Каперсы к/с, Оливки к/с, Горбуша с/м (отвар), Масло копченое, Сметана, Укроп, Масло Печеный чеснок, Специи в асс, Лимоны, Расстегай порц. 90 гр.",
+      "prepBreakdown": [
+        "Начинка на расстегай: ПФ Горбуша (зачистка), ПФ Рис жасмин, Сыр Виола, Соус Шрирача, Каперсы к/с, Сливки 33%, Соль, ПФ Бульон рыбный, Специи в асс, Бульон Хондаши.",
+        "Расстегай порц. 90 гр: ПФ Тесто на эч-почмак, ПФ Начинка на расстегай.",
+        "Кальмар (марин): ПФ Кальмары (зачистка) п/ф, Масло сливочное дорогое, Соус рыбный, ПФ Тимьян, Специи в асс.",
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Масло Печеный чеснок: Масло сливочное дорогое, ПФ Чеснок печеный, Соль.",
+        "База рыбная солянка: ПФ Бульон куриный, ПФ Брез солянка рыбная, Соль, Сахарный песок.",
+        "Брез солянка рыбная: Огурцы соленые к/с, ПФ Лук репчатый очищенный, Томаты с/с к/с, Томатная паста, Глутамат натрия, Лимоны, Специи в асс, Специи в асс, Масло растительное, Сахарный песок, Лавровый лист, Специи в асс.",
+        "Бульон куриный: Кости куриные, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Лавровый лист, Соль.",
+        "Бульон рыбный: ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Специи в асс."
+      ],
+      "allergens": "молоко; рыба; моллюски",
+      "checkLabels": "Бульон Хондаши, Тесто на эч-почмак",
+      "staffNotes": "База солянки по ПФ готовится на курином бульоне."
+    },
+    {
+      "id": "k25",
+      "sectionId": "kitchen",
+      "segmentId": "k_soups",
+      "name": "Сырный суп с креветками",
+      "ingredients": "Суп сырный БАЗА, Бульон куриный, Сыр Дор Блю/Рокфорти, Креветки тигровые очищенные, Масло копченое, Пай картофельный.",
+      "prepBreakdown": [
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Ру: Масло сливочное Стаф, Мука пшеничная.",
+        "Бульон куриный: Кости куриные, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Лавровый лист, Соль.",
+        "Суп сырный БАЗА: ПФ Бульон куриный, Сыр Чеддер, Сыр Чеддер, ПФ Ру, Сливки 33%, Специи в асс, Специи в асс, Соль, Сыр плавленный, Ксантановая камедь."
+      ],
+      "allergens": "молоко; ракообразные; глютен",
+      "checkLabels": "",
+      "staffNotes": "В сырную базу входит ру — смесь пшеничной муки и сливочного масла."
+    },
+    {
+      "id": "k26",
+      "sectionId": "kitchen",
+      "segmentId": "k_soups",
+      "name": "Токмач с домашней лапшой",
+      "ingredients": "Бульон куриный, Пассеровка овощная, Специи в асс, Лапша отварная, Грудка куриная су вид, Эч почмак 80 гр., пор, Укроп.",
+      "prepBreakdown": [
+        "Лапша: Яйцо куриное, шт, Мука пшеничная, Соль.",
+        "Лапша отварная: ПФ Лапша.",
+        "Начинка на эч-почмак: ПФ Говядина оковалок (зачистка), Масло сливочное дорогое, ПФ Лук репчатый очищенный, ПФ Картофель очищенный, Масло растительное, Соль, Специи в асс, Глутамат натрия.",
+        "Эч почмак 80 гр., пор: ПФ Тесто на эч-почмак, ПФ Начинка на эч-почмак, ПФ Льезон.",
+        "Бульон куриный: Кости куриные, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Лавровый лист, Соль."
+      ],
+      "allergens": "молоко; яйцо; глютен",
+      "checkLabels": "Тесто на эч-почмак, Льезон",
+      "staffNotes": "Лапша готовится из пшеничной муки и яйца; в начинке эчпочмака — говядина."
+    },
+    {
+      "id": "k27",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "1/2 Цыпленка",
+      "ingredients": "Цыпленок корнишон, Соус унаги трюфель, Шпинат, Томаты свежие, Масло зеленое, Соль, Лук красный очищенный, Перец чили, Кунжут Кимчи.",
+      "prepBreakdown": [
+        "Соус унаги трюфель: Соус Унаги, Фреш лимона, Соус Шрирача, Паста трюфельная с шампиньонами, Соус креветочный.",
+        "Цыпленок корнишон: Цыпленок, Соль, Сахарный песок.",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА)."
+      ],
+      "allergens": "ракообразные; кунжут",
+      "checkLabels": "Соус Унаги, Соус креветочный, Кунжут Кимчи",
+      "staffNotes": "В трюфельный унаги входит креветочный соус."
+    },
+    {
+      "id": "k28",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Говяжьи фрикадельки с картофельным пюре",
+      "ingredients": "Фарш на митболы, Картофельное пюре с/м, Соус Утка, Ягоды в ассортименте с/м, Лук фри, пок, Кунжут Кимчи, Масло сливочное.",
+      "prepBreakdown": [
+        "Соус Утка: Соус Демигласс жидкий, пок, Мед, Соус Устричный, Розмарин, Крахмал.",
+        "Картофельное пюре с/м: Пюре картофельное Фарм Фритес/т, Сливки 33%, Масло сливочное дорогое, Соль.",
+        "Фарш на митболы: ПФ Фарш говяжий (оттайка), ПФ Лук репчатый очищенный, Соль, Специи в асс."
+      ],
+      "allergens": "молоко; моллюски; кунжут",
+      "checkLabels": "Кунжут Кимчи",
+      "staffNotes": "Название заготовки «Соус Утка» не означает, что в его указанном составе есть утка."
+    },
+    {
+      "id": "k29",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Жареная куриная печень с картофельным пюре",
+      "ingredients": "Печень куриная, Соус Рибай, Мука пшеничная, Лук репчатый очищенный, Вешенки жареные, Шпинат, Соус порто, Лук жемчуг к/с маринованный, Огурцы в бурбоне, Масло зеленое, Картофельное пюре с/м.",
+      "prepBreakdown": [
+        "Соус Рибай: Соус Устричный, Соус Демигласс жидкий, пок, Масло чесночное, Соус Кимчи, Соус Шрирача, Сливки 33%, Мед, Соус соевый (концетрат), Соус ореховый.",
+        "Соус порто: Соус Демигласс жидкий, пок, Портвейн для кухни, Сахарный песок, Крахмал.",
+        "Картофельное пюре с/м: Пюре картофельное Фарм Фритес/т, Сливки 33%, Масло сливочное дорогое, Соль.",
+        "Лук жемчуг к/с маринованный: Лук жемчуг к/с, ПФ Фреш свекла, Уксус винный, Сахарный песок, Соль.",
+        "Огурцы в бурбоне: ПФ Огурцы свежие (зачистка), Виски для кухни, ПФ Чеснок очищенный, ПФ Морковь очищенная, Уксус яблочный, Сахарный песок, Специи в асс, Специи в асс, Специи в асс, Соль.",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА).",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль."
+      ],
+      "allergens": "молоко; моллюски; глютен; соя",
+      "checkLabels": "Соус Кимчи, Соус ореховый",
+      "staffNotes": "В соус рибай входят сливки, мёд, устричный, соевый и ореховый соусы."
+    },
+    {
+      "id": "k30",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Котлета по-киевски",
+      "ingredients": "Котлета по-киевски п/ф 1 пор, Картофельное пюре с/м, Соль, Молоко, Масло сливочное, Соус Цыпленок для киевских котлет, Вешенки жареные, Шпинат на стебле, Масло зеленое.",
+      "prepBreakdown": [
+        "Соус Цыпленок для киевских котлет: Сливки 33%, Соус Демигласс жидкий, пок, Соус соевый (концетрат).",
+        "Картофельное пюре с/м: Пюре картофельное Фарм Фритес/т, Сливки 33%, Масло сливочное дорогое, Соль.",
+        "Котлета по-киевски п/ф 1 пор: ПФ Фарш на киевскую котлету, ПФ Начинка на киевскую котлету, Мука пшеничная, Сухари панировочные, ПФ Льезон на киевскую котлету.",
+        "Фарш на киевскую котлету: Грудка куриная филе, Бедро куриное филе, ПФ Лук репчатый очищенный, Батон, Сливки 33%, Масло сливочное Стаф, Соль, Специи в асс.",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА)."
+      ],
+      "allergens": "молоко; глютен; соя",
+      "checkLabels": "Начинка на киевскую котлету, Льезон на киевскую котлету",
+      "staffNotes": "Фарш объединяет грудку, бедро, батон, сливки и сливочное масло; состав начинки требует уточнения."
+    },
+    {
+      "id": "k31",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Миньон из конины с перечным соусом",
+      "ingredients": "Конина Вырезка, Соль, Специи в асс, Фарш картофельный на кыстыбый, Соус Перечный, Шпинат на стебле, Масло зеленое.",
+      "prepBreakdown": [
+        "Соус Перечный: Лук красный очищенный, Чеснок очищенный, Соус Устричный, Соус соевый (концетрат), Масло сливочное Стаф, Специи в асс, Сахарный песок, Соль, Крахмал, Масло растительное.",
+        "Фарш картофельный на кыстыбый: ПФ Лук репчатый очищенный, Масло растительное, Масло сливочное дорогое, Сыр Чеддер, ПФ Картофель отварной, Специи в асс, Соль.",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА)."
+      ],
+      "allergens": "молоко; моллюски; соя",
+      "checkLabels": "",
+      "staffNotes": "Перечный соус содержит устричный и соевый соусы."
+    },
+    {
+      "id": "k32",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Рыба в хрустящей корочке с фри",
+      "ingredients": "Судак, Кляр, Сыр Пармезан, Кунжут Кимчи, Огурцы тар тар, Лук зеленый, Картофель фри/т, Соус Тар-тар.",
+      "prepBreakdown": [
+        "Соус Тар-тар: Майонез Хелманс, Кетчуп Хайнц, Корнишоны к/с, Укроп, Каперсы к/с, Перец болгарский, Специи в асс, Соль."
+      ],
+      "allergens": "молоко; рыба; кунжут",
+      "checkLabels": "Кунжут Кимчи, Майонез Хелманс, Кляр, Огурцы тар тар",
+      "staffNotes": "В соусе тар-тар есть корнишоны, каперсы, укроп и болгарский перец."
+    },
+    {
+      "id": "k33",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Свиные ребра с трюфельным унаги",
+      "ingredients": "Ребра свиные отварные, Соус унаги трюфель, Кунжут Кимчи, Лук зеленый.",
+      "prepBreakdown": [
+        "Соус унаги трюфель: Соус Унаги, Фреш лимона, Соус Шрирача, Паста трюфельная с шампиньонами, Соус креветочный."
+      ],
+      "allergens": "ракообразные; кунжут",
+      "checkLabels": "Соус Унаги, Соус креветочный, Кунжут Кимчи",
+      "staffNotes": "Трюфельный унаги включает лимонный фреш, шрирачу и креветочный соус."
+    },
+    {
+      "id": "k34",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Сибас на гриле с чили-цитроном",
+      "ingredients": "Сибас, Эмульсия на рыбу, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА), Масло розмариновое, Каперсы к/с, Соль, Горох с/м, Соус Свит Чили/т.",
+      "prepBreakdown": [
+        "Эмульсия на рыбу: Масло сливочное, Ксантановая камедь.",
+        "Масло розмариновое: Масло растительное, ПФ Чеснок очищенный, ПФ Розмарин, ПФ Перец чили (зачистка)."
+      ],
+      "allergens": "молоко; рыба",
+      "checkLabels": "",
+      "staffNotes": "Эмульсия на рыбу готовится из сливочного масла, воды и ксантана."
+    },
+    {
+      "id": "k35",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Строганов из конины",
+      "ingredients": "Конина Вырезка, Лук пассерованный, Вешенки жареные, Специи в асс, Соль, Соус Рибай, Масло сливочное, Картофельное пюре с/м, Молоко, Масло зеленое, Масло трюфельное, Горчица зернистая, Кунжут Кимчи.",
+      "prepBreakdown": [
+        "Соус Рибай: Соус Устричный, Соус Демигласс жидкий, пок, Масло чесночное, Соус Кимчи, Соус Шрирача, Сливки 33%, Мед, Соус соевый (концетрат), Соус ореховый.",
+        "Картофельное пюре с/м: Пюре картофельное Фарм Фритес/т, Сливки 33%, Масло сливочное дорогое, Соль.",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА).",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль."
+      ],
+      "allergens": "молоко; моллюски; горчица; кунжут; соя",
+      "checkLabels": "Соус Кимчи, Соус ореховый, Кунжут Кимчи",
+      "staffNotes": "Ореховый компонент находится в соусе рибай, а не только в оформлении блюда."
+    },
+    {
+      "id": "k36",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Утиная ножка с картофельным муссом",
+      "ingredients": "Ножка утиная маринованная ПОР, Варенье из груши, Крем грибной, Соус Утка, Лисички, Шпинат, Масло трюфельное, Мусс картофельный, Масло зеленое.",
+      "prepBreakdown": [
+        "Соус Утка: Соус Демигласс жидкий, пок, Мед, Соус Устричный, Розмарин, Крахмал.",
+        "Мусс картофельный: Пюре картофельное, Сливки 33%, Молоко, Чеснок печеный, Соль.",
+        "Варенье из груши: ПФ Груши очищенные, Специи в асс, Специи в асс, Вермут для кухни, л, Сахарный песок, Специи в асс.",
+        "Ножка утиная маринованная ПОР: Ножка утиная, шт, Соль, Специи в асс, Масло оливковое, ПФ Тимьян, ПФ Чеснок очищенный.",
+        "Крем грибной: ПФ Шампиньоны жарен, Сыр Виола, Бульон Япония, Соль, Сыр Креметта, Паста трюфельная с шампиньонами.",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА)."
+      ],
+      "allergens": "молоко; моллюски",
+      "checkLabels": "Бульон Япония, Пюре картофельное",
+      "staffNotes": "Грушевое варенье готовится с вермутом, корицей, бадьяном и куркумой."
+    },
+    {
+      "id": "k37",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Фирменный бургер Петровский Штофъ",
+      "ingredients": "Соус Сырный, Булочка для гамбургера, шт, Масло сливочное, Соус на бургер, Листья Айсберга, Томаты свежие, Сахарный песок, Соль, Масло оливковое, Мясо фарш для бургера, Сыр Чеддер, Лук красный очищенный, Лук фри, пок, Корнишоны к/с, Масло трюфельное.",
+      "prepBreakdown": [
+        "Соус Сырный: Сыр Чеддер, Сыр плавленный, Сыр Пармезан, Бульон куриный, Специи в асс, Ксантановая камедь, Сливки 33%, Молоко.",
+        "Соус на бургер: Соус Айоли, Соус Кимчи, Паста трюфельная с шампиньонами, Горчица дижонская, Корнишоны к/с, Кетчуп Хайнц.",
+        "Мясо фарш для бургера: Мясо фарш, Жир говяжий.",
+        "Соус Айоли: Желток яичный, Масло растительное, Соль, ПФ Фреш лимона.",
+        "Соус Сырный новый: Сыр Чеддер, Сыр плавленный, Сыр Пармезан дешевый, ПФ Бульон куриный, Специи в асс, Ксантановая камедь, Сливки 33%, Молоко.",
+        "Бульон куриный: Кости куриные, ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Лавровый лист, Соль."
+      ],
+      "allergens": "молоко; яйцо; глютен; горчица",
+      "checkLabels": "Соус Кимчи",
+      "staffNotes": "Рецептура фарша содержит «мясо фарш» и говяжий жир; вид основного мяса нужно подтвердить."
+    },
+    {
+      "id": "k38",
+      "sectionId": "kitchen",
+      "segmentId": "k_mains",
+      "name": "Щечки с птитимом",
+      "ingredients": "Птитим, Щечки томленные, Соус порто, Вешенки жареные, Эмульсия на рыбу, Сыр Пармезан, Шпинат, Соус Перечный, Томаты вяленые к/с.",
+      "prepBreakdown": [
+        "Соус порто: Соус Демигласс жидкий, пок, Портвейн для кухни, Сахарный песок, Крахмал.",
+        "Эмульсия на рыбу: Масло сливочное, Ксантановая камедь.",
+        "Соус Перечный: Лук красный очищенный, Чеснок очищенный, Соус Устричный, Соус соевый (концетрат), Масло сливочное Стаф, Специи в асс, Сахарный песок, Соль, Крахмал, Масло растительное.",
+        "Щечки томленные: ПФ Щечки оттайка, Сусло кваса, ПФ Морковь очищенная, ПФ Лук репчатый очищенный, Соус Кимчи, ПФ Тимьян, ПФ Розмарин, ПФ Чеснок очищенный, Мед, Масло растительное, Ягоды можевельника, Специи в асс."
+      ],
+      "allergens": "молоко; моллюски; глютен; соя",
+      "checkLabels": "Соус Кимчи",
+      "staffNotes": "В заготовке щёчек указаны квасное сусло, красное вино, мёд и можжевельник."
+    },
+    {
+      "id": "k39",
+      "sectionId": "kitchen",
+      "segmentId": "k_steaks",
+      "name": "Стейк Мачете",
+      "ingredients": "Стейк Мачете.",
+      "prepBreakdown": [],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "",
+      "staffNotes": "ТТК рассчитана на 1 кг продукта; это расчётная база, а не подтверждённый вес порции."
+    },
+    {
+      "id": "k40",
+      "sectionId": "kitchen",
+      "segmentId": "k_steaks",
+      "name": "Стейк Рибай \"Ферма\"",
+      "ingredients": "Говядина Рибай Ферма.",
+      "prepBreakdown": [],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "",
+      "staffNotes": "В ТТК используется говядина; гарнир и соус оформлены отдельным набором."
+    },
+    {
+      "id": "k41",
+      "sectionId": "kitchen",
+      "segmentId": "k_steaks",
+      "name": "Стейк Стриплоин",
+      "ingredients": "Стриплойн.",
+      "prepBreakdown": [],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "",
+      "staffNotes": "ТТК стейка содержит одну мясную позицию; состав набора вынесен отдельно."
+    },
+    {
+      "id": "k42",
+      "sectionId": "kitchen",
+      "segmentId": "k_steaks",
+      "name": "Стейк Томагавк",
+      "ingredients": "Конина Томагавк.",
+      "prepBreakdown": [],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "",
+      "staffNotes": "В ПФ указана именно конина, хотя в названии блюда вид мяса не назван."
+    },
+    {
+      "id": "k43",
+      "sectionId": "kitchen",
+      "segmentId": "k_steaks",
+      "name": "Набор Мачете/Стриплоин",
+      "ingredients": "Соус Рибай, Коул-слоу.",
+      "prepBreakdown": [
+        "Соус Рибай: Соус Устричный, Соус Демигласс жидкий, пок, Масло чесночное, Соус Кимчи, Соус Шрирача, Сливки 33%, Мед, Соус соевый (концетрат), Соус ореховый.",
+        "Капуста на коул-слоу: ПФ Капуста к/к (зачистка), ПФ Капуста б/к (зачистка), Соль.",
+        "Коул-слоу: ПФ Капуста на коул-слоу, ПФ Соус коул-слоу, ПФ Лук красный очищенный, Соль, ПФ Фреш лимона.",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль.",
+        "Соус коул-слоу: Сметана, Майонез Хелманс, Горчица дижонская, Соль, Сахарный песок, Специи в асс, ПФ Чеснок очищенный, Мед."
+      ],
+      "allergens": "молоко; моллюски; горчица; соя",
+      "checkLabels": "Соус Кимчи, Соус ореховый, Майонез Хелманс",
+      "staffNotes": "В рецептуре набора мясо не указано: только соус и коул-слоу."
+    },
+    {
+      "id": "k44",
+      "sectionId": "kitchen",
+      "segmentId": "k_steaks",
+      "name": "Набор Томагавк/Рибай Ферма",
+      "ingredients": "Соус Перечный, Коул-слоу.",
+      "prepBreakdown": [
+        "Соус Перечный: Лук красный очищенный, Чеснок очищенный, Соус Устричный, Соус соевый (концетрат), Масло сливочное Стаф, Специи в асс, Сахарный песок, Соль, Крахмал, Масло растительное.",
+        "Капуста на коул-слоу: ПФ Капуста к/к (зачистка), ПФ Капуста б/к (зачистка), Соль.",
+        "Коул-слоу: ПФ Капуста на коул-слоу, ПФ Соус коул-слоу, ПФ Лук красный очищенный, Соль, ПФ Фреш лимона.",
+        "Соус коул-слоу: Сметана, Майонез Хелманс, Горчица дижонская, Соль, Сахарный песок, Специи в асс, ПФ Чеснок очищенный, Мед."
+      ],
+      "allergens": "молоко; моллюски; горчица; соя",
+      "checkLabels": "Майонез Хелманс",
+      "staffNotes": "Набор не является стейком и не включает мясо по указанной ТТК."
+    },
+    {
+      "id": "k45",
+      "sectionId": "kitchen",
+      "segmentId": "k_bruschetta",
+      "name": "Брускетта с сельдью \"Под первый Штофъ\"",
+      "ingredients": "Сельдь филе соленая, Мусс из хрена, Лук красный очищенный, Чиабатта, Заправка медово горчичная, Лук зеленый, Чили-чеснок.",
+      "prepBreakdown": [
+        "Мусс из хрена: Хрен сливочный, Сыр Креметта, Соль.",
+        "Заправка медово горчичная: Мед, Горчица зернистая, Фреш лимона, Масло растительное.",
+        "Чили-чеснок: ПФ Перец чили (зачистка), ПФ Чеснок очищенный, Масло растительное."
+      ],
+      "allergens": "молоко; рыба; глютен; горчица",
+      "checkLabels": "",
+      "staffNotes": "Мусс приготовлен из сливочного хрена и сыра креметта."
+    },
+    {
+      "id": "k46",
+      "sectionId": "kitchen",
+      "segmentId": "k_bruschetta",
+      "name": "Тапас с балтийской килькой и печёным перцем",
+      "ingredients": "Хлеб бородинский на тапасы, Сыр Креметта, Перец болгарский запеченый, Икра Тобико, Килька (анчоус) к/с (100 гр сух), Лук зеленый.",
+      "prepBreakdown": [],
+      "allergens": "молоко; рыба; глютен",
+      "checkLabels": "",
+      "staffNotes": "В ТТК указаны два рыбных компонента: килька и икра тобико."
+    },
+    {
+      "id": "k47",
+      "sectionId": "kitchen",
+      "segmentId": "k_bruschetta",
+      "name": "Тапас с шпротой, луком и яйцом",
+      "ingredients": "Чиабатта, Огурцы свежие, Фарш лук яйцо, Шпроты, Лук зеленый, Сыр Белпер Кнолле, Чили-чеснок, Масло копченое.",
+      "prepBreakdown": [
+        "Фарш лук яйцо: Яйцо куриное, шт, ПФ Лук зеленый (зачистка), ПФ Соус Цезарь, Соль, Специи в асс.",
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Соус Айоли: Желток яичный, Масло растительное, Соль, ПФ Фреш лимона.",
+        "Соус Цезарь: ПФ Соус Айоли, Масло оливковое, Сыр Дор Блю/Рокфорти, Сыр Пармезан, ПФ Чеснок очищенный, Сметана, Соус Ворчестер, Соус рыбный, Килька (анчоус) к/с (100 гр сух).",
+        "Чили-чеснок: ПФ Перец чили (зачистка), ПФ Чеснок очищенный, Масло растительное."
+      ],
+      "allergens": "молоко; яйцо; рыба; глютен",
+      "checkLabels": "Соус Ворчестер",
+      "staffNotes": "В яичную начинку входит соус «Цезарь» с анчоусом."
+    },
+    {
+      "id": "k48",
+      "sectionId": "kitchen",
+      "segmentId": "k_sides",
+      "name": "Батат фри",
+      "ingredients": "Батат фри, Сыр Пармезан, Соус Блю Чиз, Соус на гренки.",
+      "prepBreakdown": [
+        "Соус Блю Чиз: Сыр Дор Блю/Рокфорти, Сыр Чеддер, Сметана, Майонез Хелманс, Фреш лимона, Мак распаренный, Специи в асс.",
+        "Соус на гренки: Соус Кимчи, Соус Шрирача."
+      ],
+      "allergens": "молоко",
+      "checkLabels": "Майонез Хелманс, Соус Кимчи",
+      "staffNotes": "Блю чиз включает дор блю, чеддер, сметану и майонез."
+    },
+    {
+      "id": "k49",
+      "sectionId": "kitchen",
+      "segmentId": "k_sides",
+      "name": "Гриль-салат \"Хоровац\"",
+      "ingredients": "Овощи на хоровац, Соус Шашлычный, Масло чесночное, Лук красный очищенный, Горох с/м, Кунжут Кимчи, Масло копченое, Кинза, Лавашик, шт.",
+      "prepBreakdown": [
+        "Соус Шашлычный: Кетчуп Хайнц, Перец болгарский, Аджика, Чеснок очищенный, Соль, Специи в асс, Специи в асс, Специи в асс, Укроп.",
+        "Овощи на хоровац: ПФ Томаты запеченые, ПФ Перец болгарский запеченый, ПФ Баклажаны запеченые.",
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Масло чесночное: Масло растительное, ПФ Чеснок очищенный, Соль."
+      ],
+      "allergens": "кунжут",
+      "checkLabels": "Кунжут Кимчи",
+      "staffNotes": "Шашлычный соус готовится с томатным кетчупом, аджикой, чесноком и специями."
+    },
+    {
+      "id": "k50",
+      "sectionId": "kitchen",
+      "segmentId": "k_sides",
+      "name": "Кукуруза на гриле",
+      "ingredients": "Кукуруза початок отварной, Соль, Сыр Пармезан.",
+      "prepBreakdown": [],
+      "allergens": "молоко",
+      "checkLabels": "",
+      "staffNotes": "В рецептуре три позиции: кукуруза, соль и пармезан."
+    },
+    {
+      "id": "k51",
+      "sectionId": "kitchen",
+      "segmentId": "k_sides",
+      "name": "Печеный картофель с трюфельной сметаной",
+      "ingredients": "Картофель запеченный, Лук репчатый очищенный, Лисички, Масло сливочное, Соль, Специи в асс, Масло Печеный чеснок, Сметана трюфельная, Лук зеленый, Масло зеленое, Масло трюфельное.",
+      "prepBreakdown": [
+        "Сметана трюфельная: Сметана (отсаженная), Паста трюфельная с шампиньонами, Сыр Креметта, Соль.",
+        "Картофель запеченный NEW: Картофель свежий, Соль, Специи в асс, Майонез Хелманс.",
+        "Масло зеленое: Масло растительное, Зелень в асс (УКРОП, КИНЗА, ПЕТРУШКА).",
+        "Масло Печеный чеснок: Масло сливочное дорогое, ПФ Чеснок печеный, Соль.",
+        "Сметана (отсаженная): Сметана."
+      ],
+      "allergens": "молоко",
+      "checkLabels": "Майонез Хелманс",
+      "staffNotes": "Трюфельная сметана содержит креметту и трюфельную пасту с шампиньонами."
+    },
+    {
+      "id": "k52",
+      "sectionId": "kitchen",
+      "segmentId": "k_sides",
+      "name": "Фри с пармезаном",
+      "ingredients": "Картофель фри/т, Соль, Сыр Пармезан.",
+      "prepBreakdown": [],
+      "allergens": "молоко",
+      "checkLabels": "",
+      "staffNotes": "Пармезан — единственная добавка к картофелю, кроме соли."
+    },
+    {
+      "id": "k53",
+      "sectionId": "kitchen",
+      "segmentId": "k_national",
+      "name": "Вареники с картофелем",
+      "ingredients": "Вареники, Бекон жарен, Лук пассерованный, Масло сливочное, Масло растительное, Соль, Специи в асс, Сметана трюфельная, Лук фри, пок, Лук зеленый.",
+      "prepBreakdown": [
+        "Сметана трюфельная: Сметана (отсаженная), Паста трюфельная с шампиньонами, Сыр Креметта, Соль.",
+        "Вареники: ПФ Тесто на пельмени, ПФ Фарш картофельный на кыстыбый.",
+        "Фарш картофельный на кыстыбый: ПФ Лук репчатый очищенный, Масло растительное, Масло сливочное дорогое, Сыр Чеддер, ПФ Картофель отварной, Специи в асс, Соль.",
+        "Сметана (отсаженная): Сметана."
+      ],
+      "allergens": "молоко",
+      "checkLabels": "Тесто на пельмени",
+      "staffNotes": "Картофельная начинка включает чеддер и сливочное масло; блюдо содержит бекон."
+    },
+    {
+      "id": "k54",
+      "sectionId": "kitchen",
+      "segmentId": "k_national",
+      "name": "Кыстыбый со сметаной",
+      "ingredients": "Кыстыбый с картофелем 120 гр., пор, Масло сливочное, Масло растительное, Сметана.",
+      "prepBreakdown": [
+        "Кыстыбый с картофелем 120 гр., пор: ПФ Лепешка на кыстыбый 1 шт. по 40 гр., ПФ Фарш картофельный на кыстыбый.",
+        "Лепешка на кыстыбый 1 шт. по 40 гр.: Мука пшеничная, Молоко, Масло сливочное дорогое, Яйцо куриное, шт, Сахарный песок, Соль.",
+        "Фарш картофельный на кыстыбый: ПФ Лук репчатый очищенный, Масло растительное, Масло сливочное дорогое, Сыр Чеддер, ПФ Картофель отварной, Специи в асс, Соль."
+      ],
+      "allergens": "молоко; яйцо; глютен",
+      "checkLabels": "",
+      "staffNotes": "Тесто лепёшки содержит пшеничную муку, молоко, яйцо и сливочное масло."
+    },
+    {
+      "id": "k55",
+      "sectionId": "kitchen",
+      "segmentId": "k_national",
+      "name": "Пельмени с кониной",
+      "ingredients": "Пельмени с кониной, Соль, Специи в асс, Лавровый лист, Масло сливочное, Вешенки жареные, Шпинат, Мусс из пармезана, Сыр Пармезан, Масло трюфельное.",
+      "prepBreakdown": [
+        "Мусс из пармезана: Сливки 33%, Сыр Пармезан, Ксантановая камедь.",
+        "Пельмени с кониной: ПФ Тесто на пельмени, ПФ Фарш на пельмени из конины.",
+        "Фарш на пельмени из конины: ПФ Конина Кострец (зачистка), ПФ Лук репчатый очищенный, ПФ Чеснок очищенный, Соль, Специи в асс, Глутамат натрия.",
+        "Мусс из пармезана деш: Сливки 33%, Сыр Пармезан дешевый, Ксантановая камедь."
+      ],
+      "allergens": "молоко",
+      "checkLabels": "Тесто на пельмени",
+      "staffNotes": "В технологии фарша дополнительно указаны говяжий бульон и сливочное масло."
+    },
+    {
+      "id": "k56",
+      "sectionId": "kitchen",
+      "segmentId": "k_national",
+      "name": "Пельмени с лососем",
+      "ingredients": "Пельмени с лососем, Эмульсия на рыбу, Мисо паста, Масло копченое, Сыр Пармезан, Горох с/м, Каперсы к/с.",
+      "prepBreakdown": [
+        "Эмульсия на рыбу: Масло сливочное, Ксантановая камедь.",
+        "Пельмени с лососем: ПФ Тесто на пельмени, ПФ Фарш лосось.",
+        "Фарш лосось: ПФ Форель тушка (зачистка), Сыр Виола, Соус Шрирача, Каперсы к/с, Сливки 33%, ПФ Бульон рыбный, Бульон Хондаши, Специи в асс, ПФ Рис жасмин, Сухари панировочные.",
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Бульон рыбный: ПФ Лук репчатый очищенный, ПФ Морковь очищенная, Специи в асс, Специи в асс."
+      ],
+      "allergens": "молоко; рыба; глютен; соя",
+      "checkLabels": "Бульон Хондаши, Тесто на пельмени",
+      "staffNotes": "Блюдо названо «с лососем», но в ТТК рыбного фарша указана форель; вид рыбы нужно согласовать."
+    },
+    {
+      "id": "k57",
+      "sectionId": "kitchen",
+      "segmentId": "k_national",
+      "name": "Сет Татарский",
+      "ingredients": "Перемяч с говядиной 100 гр., шт, Кыстыбый с картофелем 120 гр., пор, Эч почмак 80 гр., пор, Соус Шашлычный, Сметана.",
+      "prepBreakdown": [
+        "Соус Шашлычный: Кетчуп Хайнц, Перец болгарский, Аджика, Чеснок очищенный, Соль, Специи в асс, Специи в асс, Специи в асс, Укроп.",
+        "Кыстыбый с картофелем 120 гр., пор: ПФ Лепешка на кыстыбый 1 шт. по 40 гр., ПФ Фарш картофельный на кыстыбый.",
+        "Лепешка на кыстыбый 1 шт. по 40 гр.: Мука пшеничная, Молоко, Масло сливочное дорогое, Яйцо куриное, шт, Сахарный песок, Соль.",
+        "Начинка на эч-почмак: ПФ Говядина оковалок (зачистка), Масло сливочное дорогое, ПФ Лук репчатый очищенный, ПФ Картофель очищенный, Масло растительное, Соль, Специи в асс, Глутамат натрия.",
+        "Перемяч с говядиной 100 гр., шт: ПФ Тесто на перемяч, ПФ Фарш говяжий на перемяч.",
+        "Фарш картофельный на кыстыбый: ПФ Лук репчатый очищенный, Масло растительное, Масло сливочное дорогое, Сыр Чеддер, ПФ Картофель отварной, Специи в асс, Соль.",
+        "Эч почмак 80 гр., пор: ПФ Тесто на эч-почмак, ПФ Начинка на эч-почмак, ПФ Льезон.",
+        "Фарш говяжий на перемяч: ПФ Фарш говяжий (оттайка), ПФ Лук репчатый очищенный, ПФ Петрушка (зачистка), Соль, Специи в асс."
+      ],
+      "allergens": "молоко; яйцо; глютен",
+      "checkLabels": "Тесто на перемяч, Тесто на эч-почмак, Льезон",
+      "staffNotes": "В эчпочмаках указаны говядина, картофель и лук, в кыстыбые — картофель и чеддер."
+    },
+    {
+      "id": "k58",
+      "sectionId": "kitchen",
+      "segmentId": "k_national",
+      "name": "Сочные перемячи с говядиной (2 шт)",
+      "ingredients": "Перемяч с говядиной 100 гр., шт, Соус Шашлычный.",
+      "prepBreakdown": [
+        "Соус Шашлычный: Кетчуп Хайнц, Перец болгарский, Аджика, Чеснок очищенный, Соль, Специи в асс, Специи в асс, Специи в асс, Укроп.",
+        "Перемяч с говядиной 100 гр., шт: ПФ Тесто на перемяч, ПФ Фарш говяжий на перемяч.",
+        "Фарш говяжий на перемяч: ПФ Фарш говяжий (оттайка), ПФ Лук репчатый очищенный, ПФ Петрушка (зачистка), Соль, Специи в асс."
+      ],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "Тесто на перемяч",
+      "staffNotes": "В ТТК фарша указана говядина; баранина в рецептуре не перечислена."
+    },
+    {
+      "id": "k59",
+      "sectionId": "kitchen",
+      "segmentId": "k_national",
+      "name": "Эчпочмак (2 шт)",
+      "ingredients": "Эч почмак 80 гр., пор.",
+      "prepBreakdown": [
+        "Начинка на эч-почмак: ПФ Говядина оковалок (зачистка), Масло сливочное дорогое, ПФ Лук репчатый очищенный, ПФ Картофель очищенный, Масло растительное, Соль, Специи в асс, Глутамат натрия.",
+        "Эч почмак 80 гр., пор: ПФ Тесто на эч-почмак, ПФ Начинка на эч-почмак, ПФ Льезон."
+      ],
+      "allergens": "молоко",
+      "checkLabels": "Тесто на эч-почмак, Льезон",
+      "staffNotes": "В состав начинки входит сливочное масло; состав теста и льезона требует уточнения."
+    },
+    {
+      "id": "k60",
+      "sectionId": "kitchen",
+      "segmentId": "k_bread",
+      "name": "Хлебная корзина",
+      "ingredients": "Булочка фран/праж, шт., Масло Печеный чеснок, Масло копченое.",
+      "prepBreakdown": [
+        "Масло копченое: Масло растительное, Специи в асс.",
+        "Масло Печеный чеснок: Масло сливочное дорогое, ПФ Чеснок печеный, Соль."
+      ],
+      "allergens": "молоко; глютен",
+      "checkLabels": "",
+      "staffNotes": "«Копчёное масло» в этой ТТК — растительное масло с копчёной паприкой."
+    },
+    {
+      "id": "k61",
+      "sectionId": "kitchen",
+      "segmentId": "k_bread",
+      "name": "Лаваш \"Штофъ\"",
+      "ingredients": "Лепешка на кыстыбый 1 шт. по 40 гр..",
+      "prepBreakdown": [
+        "Лепешка на кыстыбый 1 шт. по 40 гр.: Мука пшеничная, Молоко, Масло сливочное дорогое, Яйцо куриное, шт, Сахарный песок, Соль."
+      ],
+      "allergens": "молоко; яйцо; глютен",
+      "checkLabels": "",
+      "staffNotes": "По ТТК используется лепёшка для кыстыбыя массой 40 г, а не классический тонкий лаваш."
+    },
+    {
+      "id": "k62",
+      "sectionId": "kitchen",
+      "segmentId": "k_desserts",
+      "name": "Баскский чизкейк",
+      "ingredients": "Бакский Чизкейк, Варенье из груши.",
+      "prepBreakdown": [
+        "Варенье из груши: ПФ Груши очищенные, Специи в асс, Специи в асс, Вермут для кухни, л, Сахарный песок, Специи в асс.",
+        "Бакский Чизкейк: ПФ Сыр Креметта, Яйцо куриное, шт, Крахмал, Сахар ванильный, Сливки 33%, Сахарный песок."
+      ],
+      "allergens": "молоко; яйцо",
+      "checkLabels": "",
+      "staffNotes": "В рецептуре чизкейка указан крахмал; пшеничная мука в составе самого ПФ не перечислена."
+    },
+    {
+      "id": "k63",
+      "sectionId": "kitchen",
+      "segmentId": "k_desserts",
+      "name": "Мороженое 50 гр.",
+      "ingredients": "Мороженое в асс, Рожок вафельный, шт.",
+      "prepBreakdown": [],
+      "allergens": "глютен",
+      "checkLabels": "Мороженое в асс",
+      "staffNotes": "ТТК не фиксирует конкретный вкус и производителя мороженого."
+    },
+    {
+      "id": "k64",
+      "sectionId": "kitchen",
+      "segmentId": "k_desserts",
+      "name": "Персиковый тарт татен с соленой карамелью",
+      "ingredients": "Персики к/с, Сироп карамельный, Тесто тартатен, Мороженое в асс, Соленая карамель.",
+      "prepBreakdown": [
+        "Сироп карамельный: Сахарный песок, Масло сливочное дорогое.",
+        "Соленая карамель: Сахарный песок, Сливки 33%, Масло сливочное дорогое, Соль.",
+        "Тесто тартатен: Масло сливочное дорогое, Мука пшеничная, Сахарный песок, Яйцо куриное, шт, Соль."
+      ],
+      "allergens": "молоко; яйцо; глютен",
+      "checkLabels": "Мороженое в асс",
+      "staffNotes": "В солёную карамель входят сливки и сливочное масло."
+    },
+    {
+      "id": "k65",
+      "sectionId": "kitchen",
+      "segmentId": "k_sauces",
+      "name": "Соус Блю чиз 30 гр.",
+      "ingredients": "Соус Блю Чиз.",
+      "prepBreakdown": [
+        "Соус Блю Чиз: Сыр Дор Блю/Рокфорти, Сыр Чеддер, Сметана, Майонез Хелманс, Фреш лимона, Мак распаренный, Специи в асс."
+      ],
+      "allergens": "молоко",
+      "checkLabels": "Майонез Хелманс",
+      "staffNotes": "В этой версии соуса используется распаренный мак."
+    },
+    {
+      "id": "k66",
+      "sectionId": "kitchen",
+      "segmentId": "k_sauces",
+      "name": "Соус Сладкий чили 30 гр.",
+      "ingredients": "Соус Свит Чили/т.",
+      "prepBreakdown": [],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "",
+      "staffNotes": "В ТТК указан покупной соус свит чили; состав проверяется по этикетке."
+    },
+    {
+      "id": "k67",
+      "sectionId": "kitchen",
+      "segmentId": "k_sauces",
+      "name": "Соус Чимичури 30 гр.",
+      "ingredients": "Соус Чимичури.",
+      "prepBreakdown": [
+        "Соус Чимичури: Масло растительное, Соус Свит Чили/т, Кинза, Петрушка, Перец чили, Фреш лайма.",
+        "Соус Чимичури (пробитый): Масло растительное, Соус Свит Чили/т, ПФ Кинза (зачистка), ПФ Петрушка (зачистка), ПФ Перец чили (зачистка), ПФ Фреш лайма."
+      ],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "",
+      "staffNotes": "Соус пробивается до однородной консистенции по наименованию ПФ."
+    },
+    {
+      "id": "k68",
+      "sectionId": "kitchen",
+      "segmentId": "k_sauces",
+      "name": "Соус Шашлычный 30 гр.",
+      "ingredients": "Соус Шашлычный.",
+      "prepBreakdown": [
+        "Соус Шашлычный: Кетчуп Хайнц, Перец болгарский, Аджика, Чеснок очищенный, Соль, Специи в асс, Специи в асс, Специи в асс, Укроп."
+      ],
+      "allergens": "требуется уточнение состава",
+      "checkLabels": "",
+      "staffNotes": "Соус включает одновременно свежие овощи, зелень и сухие специи."
+    }
+  ]
+}

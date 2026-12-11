@@ -1,0 +1,21 @@
+{
+  "name": "tinctures-bar-guide-bot",
+  "version": "1.1.0",
+  "description": "Telegram-бот гид по барному и кухонному меню ресторана «Петровский Штофъ»",
+  "type": "module",
+  "main": "src/bot.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/bot.js",
+    "import": "node src/import-table.js",
+    "test": "node src/smoke-test.js",
+    "check": "node --check src/bot.js && node --check src/data.js && node --check src/users.js && node --check src/quiz.js && node --check src/import-table.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "grammy": "^1.35.0"
+  }
+}

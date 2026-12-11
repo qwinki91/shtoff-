@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: petrovsky-shtof-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: APPROVED_STAFF_IDS
+        sync: false
+      - key: STAFF_ONLY
+        value: "true"
+      - key: STAFF_ACCESS_CODE
+        value: SHTOF2026
+      - key: ITEMS_PER_PAGE
+        value: "10"
+      - key: TIMEZONE
+        value: Europe/Moscow
